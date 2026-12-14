@@ -1,0 +1,1069 @@
+{
+  "domain_coverage_counts": {
+    "IPSSMstudy_Benchmark_2957": {
+      "Clinical_3": [
+        3,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        5,
+        0,
+        5
+      ],
+      "TP53_state_3": [
+        3,
+        0,
+        3
+      ],
+      "Main_genes_15": [
+        15,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        15,
+        0,
+        15
+      ],
+      "Total_41": [
+        41,
+        0,
+        41
+      ]
+    },
+    "Gerstung_2015_GSE58831": {
+      "Clinical_3": [
+        3,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        3,
+        2,
+        5
+      ],
+      "TP53_state_3": [
+        0,
+        1,
+        3
+      ],
+      "Main_genes_15": [
+        14,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        9,
+        0,
+        15
+      ],
+      "Total_41": [
+        29,
+        3,
+        41
+      ]
+    },
+    "Shiozawa_2017_BMMNC94_OpenGitHub": {
+      "Clinical_3": [
+        3,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        4,
+        1,
+        5
+      ],
+      "TP53_state_3": [
+        2,
+        0,
+        3
+      ],
+      "Main_genes_15": [
+        15,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        12,
+        0,
+        15
+      ],
+      "Total_41": [
+        36,
+        1,
+        41
+      ]
+    },
+    "Shiozawa_2017_Full214_EGA": {
+      "Clinical_3": [
+        3,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        1,
+        3,
+        5
+      ],
+      "TP53_state_3": [
+        1,
+        1,
+        3
+      ],
+      "Main_genes_15": [
+        14,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        12,
+        0,
+        15
+      ],
+      "Total_41": [
+        31,
+        4,
+        41
+      ]
+    },
+    "Pellagatti_2018_GSE114922_GEO": {
+      "Clinical_3": [
+        0,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        0,
+        0,
+        5
+      ],
+      "TP53_state_3": [
+        0,
+        0,
+        3
+      ],
+      "Main_genes_15": [
+        3,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        0,
+        0,
+        15
+      ],
+      "Total_41": [
+        3,
+        0,
+        41
+      ]
+    },
+    "TRIAGE_MDS_2025_GSE220518_256394_GEO": {
+      "Clinical_3": [
+        0,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        0,
+        0,
+        5
+      ],
+      "TP53_state_3": [
+        0,
+        0,
+        3
+      ],
+      "Main_genes_15": [
+        3,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        0,
+        0,
+        15
+      ],
+      "Total_41": [
+        3,
+        0,
+        41
+      ]
+    },
+    "Pellagatti_2010_GSE19429": {
+      "Clinical_3": [
+        0,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        1,
+        1,
+        5
+      ],
+      "TP53_state_3": [
+        0,
+        0,
+        3
+      ],
+      "Main_genes_15": [
+        0,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        0,
+        0,
+        15
+      ],
+      "Total_41": [
+        1,
+        1,
+        41
+      ]
+    },
+    "Cabezon_2021_GSE152710": {
+      "Clinical_3": [
+        0,
+        0,
+        3
+      ],
+      "Cytogenetics_5": [
+        0,
+        0,
+        5
+      ],
+      "TP53_state_3": [
+        0,
+        0,
+        3
+      ],
+      "Main_genes_15": [
+        0,
+        0,
+        15
+      ],
+      "Residual_genes_15": [
+        0,
+        0,
+        15
+      ],
+      "Total_41": [
+        0,
+        0,
+        41
+      ]
+    }
+  },
+  "cohort_extras": {
+    "IPSSMstudy_Benchmark_2957": {
+      "n_total": 2957,
+      "n_mds": 2957,
+      "AGE_pct": 99.3,
+      "SEX_pct": 100.0,
+      "ANC_pct": 93.9,
+      "OS_pct": 95.1,
+      "LFS_pct": 88.5,
+      "AMLt_pct": 89.0,
+      "IPSSM_precomputed_pct": 91.3,
+      "WHO_2016_counts": [
+        [
+          "MDS-MLD",
+          639
+        ],
+        [
+          "MDS-EB1",
+          458
+        ],
+        [
+          "MDS-EB2",
+          429
+        ],
+        [
+          "CMML",
+          272
+        ],
+        [
+          "MDS-RS-SLD",
+          246
+        ],
+        [
+          "MDS-RS-MLD",
+          212
+        ],
+        [
+          "MDS-SLD",
+          191
+        ],
+        [
+          "MDS-del5q",
+          142
+        ],
+        [
+          "MDS-SLD/MLD",
+          91
+        ],
+        [
+          "NA",
+          86
+        ]
+      ],
+      "MDS_TYPE_counts": [
+        [
+          "primary",
+          2641
+        ],
+        [
+          "s_t_MDS",
+          234
+        ],
+        [
+          "NA",
+          82
+        ]
+      ],
+      "treatments_present": [
+        "hma",
+        "lenalidomid",
+        "chemotherapy",
+        "transplant"
+      ],
+      "omics_layer": "None (DNA targeted panel + CNACS + karyotype only)",
+      "cell_type": "BM/PB DNA"
+    },
+    "Gerstung_2015_GSE58831": {
+      "n_total": 176,
+      "n_mds": 159,
+      "n_controls": 17,
+      "n_mds_sequenced": 124,
+      "n_mds_expr_and_seq": 124,
+      "AGE_pct": 97.6,
+      "SEX_pct": 100.0,
+      "ANC_pct": 92.7,
+      "OS_pct": 99.2,
+      "OS_status_pct": 99.2,
+      "AMLt_pct": 11.3,
+      "AML_status_pct": 92.7,
+      "overlap_Papaemmanuil_Blood_2013": {
+        "yes": 124,
+        "no": 35
+      },
+      "overlap_Pellagatti_2010_GSE19429": {
+        "yes": 116,
+        "no": 43
+      },
+      "WHO_counts": [
+        [
+          "RAEB 2",
+          21
+        ],
+        [
+          "RCMD",
+          20
+        ],
+        [
+          "RCMD-RS",
+          19
+        ],
+        [
+          "RAEB",
+          12
+        ],
+        [
+          "RARS",
+          12
+        ],
+        [
+          "RAEB 1",
+          12
+        ],
+        [
+          "RA",
+          8
+        ],
+        [
+          "5q-",
+          6
+        ],
+        [
+          "AML-MDS",
+          5
+        ],
+        [
+          "CMML",
+          5
+        ]
+      ],
+      "omics_layer": "Affymetrix U133 Plus 2.0 Microarray (GPL570)",
+      "cell_type": "BM CD34+ cells"
+    },
+    "Shiozawa_2017_BMMNC94_OpenGitHub": {
+      "n_total": 94,
+      "n_mds": 77,
+      "WHO_counts": [
+        [
+          "RCMD",
+          21
+        ],
+        [
+          "RARS",
+          19
+        ],
+        [
+          "CMML-1",
+          11
+        ],
+        [
+          "RAEB-1",
+          9
+        ],
+        [
+          "RAEB-2",
+          9
+        ],
+        [
+          "RCUD",
+          8
+        ],
+        [
+          "AML-MDS",
+          6
+        ],
+        [
+          "RCMD-RS",
+          5
+        ],
+        [
+          "RARS-T",
+          4
+        ],
+        [
+          "MDSdel(5q)",
+          2
+        ]
+      ],
+      "AGE_pct": 100.0,
+      "SEX_pct": 100.0,
+      "ANC_pct": 96.8,
+      "LFS_pct": 100.0,
+      "Death_pct": 100.0,
+      "AML_pct": 100.0,
+      "omics_layer": "BMMNC Bulk RNA-seq (raw on EGA EGAD00001003891; 65 immune/aging/deconv scores + 67 TE features OPEN on GitHub!)",
+      "cell_type": "BM MNC (Pavia PV cohort)"
+    },
+    "Shiozawa_2017_Full214_EGA": {
+      "n_total": 214,
+      "n_pure_mds": 152,
+      "n_patients_with_muts_in_txt": 214,
+      "WHO_counts": [
+        [
+          "RCMD",
+          39
+        ],
+        [
+          "RARS",
+          34
+        ],
+        [
+          "CMML-1",
+          32
+        ],
+        [
+          "RAEB-2",
+          25
+        ],
+        [
+          "RAEB-1",
+          22
+        ],
+        [
+          "AML-MDS",
+          18
+        ],
+        [
+          "RCMD-RS",
+          17
+        ],
+        [
+          "RCUD",
+          11
+        ],
+        [
+          "RARS-T",
+          8
+        ],
+        [
+          "MDSdel(5q)",
+          4
+        ],
+        [
+          "MDS/MPN-U",
+          3
+        ],
+        [
+          "CMML-2",
+          1
+        ]
+      ],
+      "OS_pct": 100.0,
+      "LFS_pct": 100.0,
+      "EFS_pct": 100.0,
+      "omics_layer": "Bulk RNA-seq (CD34+ n=100, BMMNC n=165) on EGA EGAS00001002346 / EGAD00001003891 (controlled)",
+      "cell_type": "CD34+ and/or BMMNC"
+    },
+    "Pellagatti_2018_GSE114922_GEO": {
+      "n_total": 131,
+      "n_cd34_mds": 82,
+      "n_cd34_hc": 8,
+      "n_precursors": 41,
+      "geo_clinical_survival": "NO in GEO (in PMC6172604 Suppl Table 1; Karimi-Lab scripts confirm Age/Hb/WBC/Neut/Plt/Blast/Sex/OS Days exist for all 82 MDS)",
+      "omics_layer": "Bulk RNA-seq (Count/CPM/TPM open on GEO) + 65 precomputed MOFA scores open on GitHub",
+      "cell_type": "BM CD34+ cells (n=82 MDS + 8 HC)"
+    },
+    "TRIAGE_MDS_2025_GSE220518_256394_GEO": {
+      "n_rna_lr_mds": 185,
+      "n_rna_controls": 7,
+      "n_meth_lr_mds": 175,
+      "n_meth_controls": 7,
+      "n_paired_rna_AND_meth_UPN": 127,
+      "n_union_lr_mds_UPN": 233,
+      "paired_UPN_progression_counts": {
+        "MDS": 104,
+        "MDSp": 23
+      },
+      "geo_clinical_survival": "Binary progression only (MDS vs MDSp) + WHO subtype + Sex (in GSE256394); NO exact OS/LFS/Hb/Plt/Blasts/Cyto/55-gene panel in GEO",
+      "cell_type_caveat": "Paper Methods & GEO Series_overall_design explicitly state BMMNC RNA/DNA, though GEO GSM char_cell_line erroneously says CD34+",
+      "omics_layer": "Paired Bulk RNA-seq (GSE220518, count tar.gz) + Infinium EPIC 850K Methylation (GSE256394, BMIQ beta matrix)",
+      "cohort_scope": "Lower-Risk MDS (LR-MDS) ONLY (EUMDS Registry NCT00600860)"
+    },
+    "Pellagatti_2010_GSE19429": {
+      "n_total": 200,
+      "n_mds": 183,
+      "n_with_survival_in_karimi_rda": 176,
+      "omics_layer": "Affymetrix U133 Plus 2.0 Microarray (GPL570) - SUPERSET of GSE58831 (159/183 overlap!)",
+      "cell_type": "BM CD34+ cells"
+    },
+    "Cabezon_2021_GSE152710": {
+      "n_total_samples": 166,
+      "n_baseline_DX": 73,
+      "geo_clinical_survival": "Treatment (AZA vs other) & binary response (YES/NO) only; NO blood counts/cyto/mutations/OS time in GEO",
+      "omics_layer": "Illumina 450K DNA Methylation (GPL13534, processed beta matrix on GEO)",
+      "cohort_scope": "High-Risk MDS + secondary AML (CETLAM SMD-09)"
+    }
+  },
+  "overlap_checks_vs_IPSSMstudy": {
+    "gerstung_2015": {
+      "target": "Gerstung_2015_GSE58831",
+      "n_with_complete_fingerprint": 106,
+      "n_matched_clinical_5var": 10,
+      "pct_matched_clinical_5var": 9.4,
+      "n_matched_clinical_AND_5gene_mut": 9,
+      "pct_matched_clinical_AND_5gene_mut": 8.5,
+      "example_matches": [
+        [
+          "PD7385a",
+          "E-H-116761-T1-1-D1-1",
+          76.0,
+          77.0,
+          10.2,
+          87.0,
+          12.5
+        ],
+        [
+          "PD7386a",
+          "E-H-116765-T1-1-D1-1",
+          67.0,
+          67.0,
+          10.4,
+          336.0,
+          12.0
+        ],
+        [
+          "PD7388a",
+          "E-H-116769-T1-1-D1-1",
+          35.0,
+          35.0,
+          11.0,
+          36.0,
+          15.5
+        ],
+        [
+          "PD7364a",
+          "E-H-116706-T1-1-D1-1",
+          66.0,
+          66.0,
+          14.6,
+          128.0,
+          9.5
+        ],
+        [
+          "PD7382a",
+          "E-H-116750-T1-1-D1-1",
+          32.0,
+          32.0,
+          7.1,
+          76.0,
+          12.0
+        ]
+      ]
+    },
+    "shiozawa_2017_full214": {
+      "target": "Shiozawa_2017_Full214",
+      "n_with_complete_fingerprint": 206,
+      "n_matched_clinical_5var": 28,
+      "pct_matched_clinical_5var": 13.6,
+      "n_matched_clinical_AND_5gene_mut": 26,
+      "pct_matched_clinical_AND_5gene_mut": 12.6,
+      "example_matches": [
+        [
+          "PV1408",
+          "E-H-100205-T1-1-D1-1",
+          65.2,
+          65.0,
+          7.9,
+          415.0,
+          1.0
+        ],
+        [
+          "PV1263",
+          "E-H-100231-T1-1-D1-1",
+          71.5,
+          71.0,
+          7.0,
+          250.0,
+          2.0
+        ],
+        [
+          "PV1434",
+          "E-H-100140-T1-1-D1-1",
+          86.7,
+          87.0,
+          12.6,
+          110.0,
+          2.0
+        ],
+        [
+          "PV1406",
+          "E-H-100214-T1-1-D1-1",
+          79.9,
+          80.0,
+          13.6,
+          130.0,
+          2.0
+        ],
+        [
+          "PV1427",
+          "E-H-100206-T1-1-D1-1",
+          64.0,
+          64.0,
+          10.6,
+          147.0,
+          2.0
+        ]
+      ]
+    },
+    "shiozawa_2017_bmmnc94": {
+      "target": "Shiozawa_2017_BMMNC94",
+      "n_with_complete_fingerprint": 91,
+      "n_matched_clinical_5var": 8,
+      "pct_matched_clinical_5var": 8.8,
+      "n_matched_clinical_AND_5gene_mut": 7,
+      "pct_matched_clinical_AND_5gene_mut": 7.7,
+      "example_matches": [
+        [
+          "PV1187",
+          "E-H-100230-T1-1-D1-1",
+          76.3,
+          76.0,
+          10.7,
+          61.0,
+          3.0
+        ],
+        [
+          "PV1395",
+          "E-H-100122-T1-1-D1-1",
+          81.8,
+          82.0,
+          13.0,
+          156.0,
+          3.0
+        ],
+        [
+          "PV1403",
+          "E-H-100191-T1-1-D1-1",
+          80.3,
+          80.0,
+          7.0,
+          215.0,
+          1.0
+        ],
+        [
+          "PV1406",
+          "E-H-100214-T1-1-D1-1",
+          79.9,
+          80.0,
+          13.6,
+          130.0,
+          2.0
+        ],
+        [
+          "PV1458",
+          "E-H-100198-T1-1-D1-1",
+          66.7,
+          67.0,
+          8.33,
+          72.9,
+          4.0
+        ]
+      ]
+    }
+  },
+  "field_matrix": {
+    "IPSSMstudy_Benchmark_2957": {
+      "HB": "YES (96.4%)",
+      "PLT": "YES (96.0%)",
+      "BM_BLAST": "YES (96.5%)",
+      "CYTO_IPSSR": "YES (95.4%)",
+      "del5q": "YES (100.0%)",
+      "del7_7q": "YES (del7+del7q, 100.0%)",
+      "del17_17p": "YES (del17+del17p+chr17, 100.0%)",
+      "complex": "YES (100.0%)",
+      "TP53mut": "YES (maf+df_mut, 100.0%)",
+      "TP53maxvaf": "YES (maf VAF, 326 TP53+ pts)",
+      "TP53loh": "YES (chr17+TP53multi+CNACS_upd, 100.0%)",
+      "MLL_PTD": "YES (100.0%)",
+      "FLT3": "YES (100.0%)",
+      "ASXL1": "YES (100.0%)",
+      "CBL": "YES (100.0%)",
+      "DNMT3A": "YES (100.0%)",
+      "ETV6": "YES (100.0%)",
+      "EZH2": "YES (100.0%)",
+      "IDH2": "YES (100.0%)",
+      "KRAS": "YES (100.0%)",
+      "NPM1": "YES (100.0%)",
+      "NRAS": "YES (100.0%)",
+      "RUNX1": "YES (100.0%)",
+      "SF3B1": "YES (100.0%)",
+      "SRSF2": "YES (100.0%)",
+      "U2AF1": "YES (100.0%)",
+      "BCOR": "YES (100.0%)",
+      "BCORL1": "YES (100.0%)",
+      "CEBPA": "YES (100.0%)",
+      "ETNK1": "YES (100.0%)",
+      "GATA2": "YES (100.0%)",
+      "GNB1": "YES (100.0%)",
+      "IDH1": "YES (100.0%)",
+      "NF1": "YES (100.0%)",
+      "PHF6": "YES (100.0%)",
+      "PPM1D": "YES (100.0%)",
+      "PRPF8": "YES (100.0%)",
+      "PTPN11": "YES (100.0%)",
+      "SETBP1": "YES (100.0%)",
+      "STAG2": "YES (100.0%)",
+      "WT1": "YES (100.0%)"
+    },
+    "Gerstung_2015_GSE58831": {
+      "HB": "YES (96.0%)",
+      "PLT": "YES (96.0%)",
+      "BM_BLAST": "YES (88.7%)",
+      "del5q": "YES (94.4%)",
+      "del7_7q": "YES (97.6%)",
+      "del17_17p": "PARTIAL (abn.17 + raw Karyotype, 97.6%)",
+      "complex": "YES (94.4%)",
+      "CYTO_IPSSR": "DERIVABLE (ISCN Karyotype 94.4%; IPSS cyto 92.7%)",
+      "TP53mut": "PARTIAL (binary 0/1 only, no count>=2; 100.0%, 6 TP53+)",
+      "TP53maxvaf": "NO (not in supp table)",
+      "TP53loh": "NO (only abn.17 karyotype; no cnLOH)",
+      "MLL_PTD": "NO (absent from 43-gene supp cols)",
+      "FLT3": "YES (100.0%, n_mut=2)",
+      "ASXL1": "YES (100.0%, n_mut=21)",
+      "CBL": "YES (100.0%, n_mut=4)",
+      "DNMT3A": "YES (100.0%, n_mut=13)",
+      "ETV6": "YES (100.0%, n_mut=1)",
+      "EZH2": "YES (100.0%, n_mut=7)",
+      "IDH2": "YES (100.0%, n_mut=3)",
+      "KRAS": "YES (100.0%, n_mut=1)",
+      "NPM1": "YES (100.0%, n_mut=0)",
+      "NRAS": "YES (100.0%, n_mut=1)",
+      "RUNX1": "YES (100.0%, n_mut=8)",
+      "SF3B1": "YES (100.0%, n_mut=37)",
+      "SRSF2": "YES (100.0%, n_mut=16)",
+      "U2AF1": "YES (100.0%, n_mut=8)",
+      "BCOR": "YES (100.0%, n_mut=3)",
+      "BCORL1": "NO (absent from 43-gene supp cols)",
+      "CEBPA": "YES (100.0%, n_mut=0)",
+      "ETNK1": "NO (absent from 43-gene supp cols)",
+      "GATA2": "YES (100.0%, n_mut=1)",
+      "GNB1": "NO (absent from 43-gene supp cols)",
+      "IDH1": "YES (100.0%, n_mut=1)",
+      "NF1": "YES (100.0%, n_mut=2)",
+      "PHF6": "YES (100.0%, n_mut=4)",
+      "PPM1D": "NO (absent from 43-gene supp cols)",
+      "PRPF8": "NO (absent from 43-gene supp cols)",
+      "PTPN11": "YES (100.0%, n_mut=3)",
+      "SETBP1": "NO (absent from 43-gene supp cols)",
+      "STAG2": "YES (100.0%, n_mut=8)",
+      "WT1": "YES (100.0%, n_mut=2)"
+    },
+    "Shiozawa_2017_BMMNC94_OpenGitHub": {
+      "HB": "YES (96.8%)",
+      "PLT": "YES (96.8%)",
+      "BM_BLAST": "YES (100.0%)",
+      "CYTO_IPSSR": "YES (coded 1-5/IPSS-R cyto, 100.0%, vals={'1': 78, '3': 6, '2': 7, '0': 3})",
+      "del5q": "YES (5q_Deletion col, 100%)",
+      "del7_7q": "YES (7/7q_Deletion col, 100%)",
+      "del17_17p": "YES (17p_Deletion col, 100%)",
+      "complex": "PARTIAL (no explicit complex flag; >=3 CNAs proxy possible)",
+      "TP53mut": "YES (count via 5 cols + genotype.txt; n_TP53+=2, >=2mut=0)",
+      "TP53maxvaf": "NO (VAF not included)",
+      "TP53loh": "YES (17p_UPD + 17p_Deletion cols!)",
+      "MLL_PTD": "YES (1 mut-type cols, n_mut=1)",
+      "FLT3": "YES (1 mut-type cols, n_mut=1)",
+      "ASXL1": "YES (4 mut-type cols, n_mut=21)",
+      "CBL": "YES (4 mut-type cols, n_mut=8)",
+      "DNMT3A": "YES (5 mut-type cols, n_mut=7)",
+      "ETV6": "YES (5 mut-type cols, n_mut=4)",
+      "EZH2": "YES (5 mut-type cols, n_mut=6)",
+      "IDH2": "YES (1 mut-type cols, n_mut=1)",
+      "KRAS": "YES (1 mut-type cols, n_mut=1)",
+      "NPM1": "YES (1 mut-type cols, n_mut=0)",
+      "NRAS": "YES (1 mut-type cols, n_mut=4)",
+      "RUNX1": "YES (4 mut-type cols, n_mut=7)",
+      "SF3B1": "YES (2 mut-type cols, n_mut=36)",
+      "SRSF2": "YES (3 mut-type cols, n_mut=17)",
+      "U2AF1": "YES (1 mut-type cols, n_mut=9)",
+      "BCOR": "YES (4 mut-type cols, n_mut=2)",
+      "BCORL1": "NO (0 mut or not on panel)",
+      "CEBPA": "YES (1 mut-type cols, n_mut=1)",
+      "ETNK1": "NO (0 mut or not on panel)",
+      "GATA2": "YES (3 mut-type cols, n_mut=2)",
+      "GNB1": "NO (0 mut or not on panel)",
+      "IDH1": "YES (1 mut-type cols, n_mut=5)",
+      "NF1": "YES (3 mut-type cols, n_mut=3)",
+      "PHF6": "YES (4 mut-type cols, n_mut=3)",
+      "PPM1D": "YES (1 mut-type cols, n_mut=0)",
+      "PRPF8": "YES (1 mut-type cols, n_mut=0)",
+      "PTPN11": "YES (1 mut-type cols, n_mut=1)",
+      "SETBP1": "YES (1 mut-type cols, n_mut=2)",
+      "STAG2": "YES (4 mut-type cols, n_mut=5)",
+      "WT1": "YES (1 mut-type cols, n_mut=0)"
+    },
+    "Shiozawa_2017_Full214_EGA": {
+      "HB": "YES (96.3%)",
+      "PLT": "YES (96.3%)",
+      "BM_BLAST": "YES (100.0%)",
+      "CYTO_IPSSR": "YES (coded 0-4/1-5, 100.0%, vals={'1': 176, '2': 14, '0': 7, '4': 5, '3': 12})",
+      "del5q": "PARTIAL (in BMMNC94 Rda; need Shiozawa 2017 supp for all 214)",
+      "del7_7q": "PARTIAL (in BMMNC94 Rda; need Shiozawa 2017 supp for all 214)",
+      "del17_17p": "PARTIAL (in BMMNC94 Rda; need Shiozawa 2017 supp for all 214)",
+      "complex": "NO (not in xlsx)",
+      "TP53mut": "YES (exact count per patient in genotype.txt; n_TP53+=11)",
+      "TP53maxvaf": "NO (VAF not in genotype.txt)",
+      "TP53loh": "PARTIAL (17p_UPD in BMMNC94 Rda only)",
+      "MLL_PTD": "NO (absent in genotype.txt; check if 0 mut or unsequenced)",
+      "FLT3": "YES (genotype.txt ['FLT3'], n_mut=2)",
+      "ASXL1": "YES (genotype.txt ['ASXL1'], n_mut=47)",
+      "CBL": "YES (genotype.txt ['CBL'], n_mut=12)",
+      "DNMT3A": "YES (genotype.txt ['DNMT3A'], n_mut=19)",
+      "ETV6": "YES (genotype.txt ['ETV6'], n_mut=9)",
+      "EZH2": "YES (genotype.txt ['EZH2'], n_mut=11)",
+      "IDH2": "YES (genotype.txt ['IDH2'], n_mut=5)",
+      "KRAS": "YES (genotype.txt ['KRAS'], n_mut=6)",
+      "NPM1": "YES (genotype.txt ['NPM1'], n_mut=1)",
+      "NRAS": "YES (genotype.txt ['NRAS'], n_mut=10)",
+      "RUNX1": "YES (genotype.txt ['RUNX1'], n_mut=14)",
+      "SF3B1": "YES (genotype.txt ['SF3B1'], n_mut=68)",
+      "SRSF2": "YES (genotype.txt ['SRSF2'], n_mut=40)",
+      "U2AF1": "YES (genotype.txt ['U2AF1'], n_mut=14)",
+      "BCOR": "YES (genotype.txt ['BCOR'], n_mut=4)",
+      "BCORL1": "NO (absent in genotype.txt; check if 0 mut or unsequenced)",
+      "CEBPA": "YES (genotype.txt ['CEBPA'], n_mut=1)",
+      "ETNK1": "NO (absent in genotype.txt; check if 0 mut or unsequenced)",
+      "GATA2": "YES (genotype.txt ['GATA2'], n_mut=3)",
+      "GNB1": "NO (absent in genotype.txt; check if 0 mut or unsequenced)",
+      "IDH1": "YES (genotype.txt ['IDH1'], n_mut=6)",
+      "NF1": "YES (genotype.txt ['NF1'], n_mut=7)",
+      "PHF6": "YES (genotype.txt ['PHF6'], n_mut=6)",
+      "PPM1D": "YES (genotype.txt ['PPM1D'], n_mut=1)",
+      "PRPF8": "YES (genotype.txt ['PRPF8'], n_mut=1)",
+      "PTPN11": "YES (genotype.txt ['PTPN11'], n_mut=2)",
+      "SETBP1": "YES (genotype.txt ['SETBP1'], n_mut=10)",
+      "STAG2": "YES (genotype.txt ['STAG2'], n_mut=7)",
+      "WT1": "YES (genotype.txt ['WT1'], n_mut=2)"
+    },
+    "Pellagatti_2018_GSE114922_GEO": {
+      "HB": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "PLT": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "BM_BLAST": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "CYTO_IPSSR": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "del5q": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "del7_7q": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "del17_17p": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "complex": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "TP53mut": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "TP53maxvaf": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "TP53loh": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "MLL_PTD": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "FLT3": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "ASXL1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "CBL": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "DNMT3A": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "ETV6": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "EZH2": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "IDH2": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "KRAS": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "NPM1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "NRAS": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "RUNX1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "SF3B1": "YES in GEO (100.0%, n_mut=28)",
+      "SRSF2": "YES in GEO (100.0%, n_mut=8)",
+      "U2AF1": "YES in GEO (100.0%, n_mut=6)",
+      "BCOR": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "BCORL1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "CEBPA": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "ETNK1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "GATA2": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "GNB1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "IDH1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "NF1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "PHF6": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "PPM1D": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "PRPF8": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "PTPN11": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "SETBP1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "STAG2": "NO in GEO (in PMC6172604 Suppl Tables 1-2)",
+      "WT1": "NO in GEO (in PMC6172604 Suppl Tables 1-2)"
+    },
+    "TRIAGE_MDS_2025_GSE220518_256394_GEO": {
+      "HB": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "PLT": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "BM_BLAST": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "CYTO_IPSSR": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "del5q": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "del7_7q": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "del17_17p": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "complex": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "TP53mut": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "TP53maxvaf": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "TP53loh": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "MLL_PTD": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "FLT3": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "ASXL1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "CBL": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "DNMT3A": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "ETV6": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "EZH2": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "IDH2": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "KRAS": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "NPM1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "NRAS": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "RUNX1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "SF3B1": "YES in GEO (RNA n_mut=75/185; Meth n_mut=55/175)",
+      "SRSF2": "YES in GEO (RNA n_mut=31/185; Meth n_mut=32/175)",
+      "U2AF1": "YES in GEO (RNA n_mut=11/185; Meth n_mut=10/175)",
+      "BCOR": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "BCORL1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "CEBPA": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "ETNK1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "GATA2": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "GNB1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "IDH1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "NF1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "PHF6": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "PPM1D": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "PRPF8": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "PTPN11": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "SETBP1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "STAG2": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)",
+      "WT1": "NO in GEO (EUMDS controlled request to L.M.; check PMC11754767 s001-s011.xlsx)"
+    },
+    "Pellagatti_2010_GSE19429": {
+      "HB": "NO",
+      "PLT": "NO",
+      "BM_BLAST": "NO",
+      "CYTO_IPSSR": "NO",
+      "del5q": "YES in GEO (char_genome_variation)",
+      "del7_7q": "PARTIAL in GEO (char_genome_variation)",
+      "del17_17p": "NO",
+      "complex": "NO",
+      "TP53mut": "NO",
+      "TP53maxvaf": "NO",
+      "TP53loh": "NO",
+      "MLL_PTD": "NO",
+      "FLT3": "NO",
+      "ASXL1": "NO",
+      "CBL": "NO",
+      "DNMT3A": "NO",
+      "ETV6": "NO",
+      "EZH2": "NO",
+      "IDH2": "NO",
+      "KRAS": "NO",
+      "NPM1": "NO",
+      "NRAS": "NO",
+      "RUNX1": "NO",
+      "SF3B1": "NO",
+      "SRSF2": "NO",
+      "U2AF1": "NO",
+      "BCOR": "NO",
+      "BCORL1": "NO",
+      "CEBPA": "NO",
+      "ETNK1": "NO",
+      "GATA2": "NO",
+      "GNB1": "NO",
+      "IDH1": "NO",
+      "NF1": "NO",
+      "PHF6": "NO",
+      "PPM1D": "NO",
+      "PRPF8": "NO",
+      "PTPN11": "NO",
+      "SETBP1": "NO",
+      "STAG2": "NO",
+      "WT1": "NO"
+    },
+    "Cabezon_2021_GSE152710": {
+      "HB": "NO in GEO",
+      "PLT": "NO in GEO",
+      "BM_BLAST": "NO in GEO",
+      "CYTO_IPSSR": "NO in GEO",
+      "del5q": "NO in GEO",
+      "del7_7q": "NO in GEO",
+      "del17_17p": "NO in GEO",
+      "complex": "NO in GEO",
+      "TP53mut": "NO in GEO",
+      "TP53maxvaf": "NO in GEO",
+      "TP53loh": "NO in GEO",
+      "MLL_PTD": "NO in GEO",
+      "FLT3": "NO in GEO",
+      "ASXL1": "NO in GEO",
+      "CBL": "NO in GEO",
+      "DNMT3A": "NO in GEO",
+      "ETV6": "NO in GEO",
+      "EZH2": "NO in GEO",
+      "IDH2": "NO in GEO",
+      "KRAS": "NO in GEO",
+      "NPM1": "NO in GEO",
+      "NRAS": "NO in GEO",
+      "RUNX1": "NO in GEO",
+      "SF3B1": "NO in GEO",
+      "SRSF2": "NO in GEO",
+      "U2AF1": "NO in GEO",
+      "BCOR": "NO in GEO",
+      "BCORL1": "NO in GEO",
+      "CEBPA": "NO in GEO",
+      "ETNK1": "NO in GEO",
+      "GATA2": "NO in GEO",
+      "GNB1": "NO in GEO",
+      "IDH1": "NO in GEO",
+      "NF1": "NO in GEO",
+      "PHF6": "NO in GEO",
+      "PPM1D": "NO in GEO",
+      "PRPF8": "NO in GEO",
+      "PTPN11": "NO in GEO",
+      "SETBP1": "NO in GEO",
+      "STAG2": "NO in GEO",
+      "WT1": "NO in GEO"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+"feature","n","events","adj_OR","LRT_p"
+"SIG_EMK_Erythroid_Mega",134,18,1.219,0.471
+"SIG_IMP_minus_EMK",134,18,1.013,0.96
+"SIG_Mature_Myeloid",134,18,1.509,0.177
+"SIG_Stem_minus_Myeloid",134,18,0.86,0.563
+"SIG_LSC17_fixed",134,18,1.09,0.735
+"SIG_IFN_AntigenPres",134,18,0.704,0.192
+"SIG_Immune_Checkpoint_Exhaust",134,18,0.727,0.225
+"SIG_Tcell_Effector_TIS",134,18,0.614,0.0664

@@ -1,0 +1,44 @@
+{
+  "karimi_extra_error": "HTTP Error 502: Bad Gateway",
+  "gerstung_ok": false,
+  "epmc": {
+    "39850648": {
+      "pmcid": "PMC11754767",
+      "title": "Somatic mutations and DNA methylation identify a subgroup of poor prognosis within lower-risk myelodysplastic syndromes.",
+      "doi": "10.1002/hem3.70073",
+      "year": "2025",
+      "isOpenAccess": "Y",
+      "pmc_supp_links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11754767/pdf/HEM3-9-e70073.pdf"
+      ],
+      "data_availability_snippet": "DATA AVAILABILITY STATEMENT "
+    },
+    "29930011": {
+      "pmcid": "PMC6172604",
+      "title": "Impact of spliceosome mutations on RNA splicing in myelodysplasia: dysregulated genes/pathways and clinical associations.",
+      "doi": "10.1182/blood-2018-04-843771",
+      "year": "2018",
+      "isOpenAccess": "N",
+      "pmc_supp_links": [],
+      "data_availability_snippet": "data availability statements, or supplementary materials included in this article. "
+    },
+    "33446256": {
+      "pmcid": "PMC7809812",
+      "title": "Different methylation signatures at diagnosis in patients with high-risk myelodysplastic syndromes and secondary acute myeloid leukemia predict azacitidine response and longer survival.",
+      "doi": "10.1186/s13148-021-01002-y",
+      "year": "2021",
+      "isOpenAccess": "Y",
+      "pmc_supp_links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7809812/pdf/13148_2021_Article_1002.pdf"
+      ],
+      "data_availability_snippet": "data availability statements, or supplementary materials included in this article. "
+    },
+    "28827407": {
+      "pmcid": null,
+      "title": "Arl8b is required for lysosomal degradation of maternal proteins in the visceral yolk sac endoderm of mouse embryos.",
+      "doi": "10.1242/jcs.200519",
+      "year": "2017",
+      "isOpenAccess": "N"
+    }
+  }
+}

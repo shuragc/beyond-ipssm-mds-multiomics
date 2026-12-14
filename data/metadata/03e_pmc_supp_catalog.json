@@ -1,0 +1,267 @@
+{
+  "triage_mds_2025": {
+    "pmcid": "PMC11754767",
+    "supp_files": [
+      {
+        "file": "HEM3-9-e70073-s012.docx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s012.docx",
+        "context": "> Supporting information Supporting information. HEM3-9-e70073-s012.docx (15.5MB, docx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s008.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"us"
+      },
+      {
+        "file": "HEM3-9-e70073-s008.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s008.xlsx",
+        "context": "a-link\">HEM3-9-e70073-s012.docx (15.5MB, docx) Supporting information. HEM3-9-e70073-s008.xlsx (154.5KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s005.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"u"
+      },
+      {
+        "file": "HEM3-9-e70073-s005.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s005.xlsx",
+        "context": "-link\">HEM3-9-e70073-s008.xlsx (154.5KB, xlsx) Supporting information. HEM3-9-e70073-s005.xlsx (4.3MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s004.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa"
+      },
+      {
+        "file": "HEM3-9-e70073-s004.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s004.xlsx",
+        "context": "sa-link\">HEM3-9-e70073-s005.xlsx (4.3MB, xlsx) Supporting information. HEM3-9-e70073-s004.xlsx (1.2MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s001.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa"
+      },
+      {
+        "file": "HEM3-9-e70073-s001.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s001.xlsx",
+        "context": "sa-link\">HEM3-9-e70073-s004.xlsx (1.2MB, xlsx) Supporting information. HEM3-9-e70073-s001.xlsx (3.2MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s003.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa"
+      },
+      {
+        "file": "HEM3-9-e70073-s003.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s003.xlsx",
+        "context": "sa-link\">HEM3-9-e70073-s001.xlsx (3.2MB, xlsx) Supporting information. HEM3-9-e70073-s003.xlsx (1.8MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s002.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa"
+      },
+      {
+        "file": "HEM3-9-e70073-s002.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s002.xlsx",
+        "context": "sa-link\">HEM3-9-e70073-s003.xlsx (1.8MB, xlsx) Supporting information. HEM3-9-e70073-s002.xlsx (429.3KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s010.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"u"
+      },
+      {
+        "file": "HEM3-9-e70073-s010.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s010.xlsx",
+        "context": "-link\">HEM3-9-e70073-s002.xlsx (429.3KB, xlsx) Supporting information. HEM3-9-e70073-s010.xlsx (12.1KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s009.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"us"
+      },
+      {
+        "file": "HEM3-9-e70073-s009.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s009.xlsx",
+        "context": "a-link\">HEM3-9-e70073-s010.xlsx (12.1KB, xlsx) Supporting information. HEM3-9-e70073-s009.xlsx (180.6KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s007.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"u"
+      },
+      {
+        "file": "HEM3-9-e70073-s007.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s007.xlsx",
+        "context": "-link\">HEM3-9-e70073-s009.xlsx (180.6KB, xlsx) Supporting information. HEM3-9-e70073-s007.xlsx (158.2KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s011.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"u"
+      },
+      {
+        "file": "HEM3-9-e70073-s011.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s011.xlsx",
+        "context": "-link\">HEM3-9-e70073-s007.xlsx (158.2KB, xlsx) Supporting information. HEM3-9-e70073-s011.xlsx (99.6KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s006.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"us"
+      },
+      {
+        "file": "HEM3-9-e70073-s006.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s006.xlsx",
+        "context": "a-link\">HEM3-9-e70073-s011.xlsx (99.6KB, xlsx) Supporting information. HEM3-9-e70073-s006.xlsx (28.2KB, xlsx) ACKNOWLEDGMENTS The authors acknowledge MDS‐RIGHT consortium members, the physicians of the Groupe Francophone des Myélodysplasies: Pr. Bruno Quesnel, CHRU Lille, Pr. Mathilde Hunaul"
+      },
+      {
+        "file": "HEM3-9-e70073-s012.docx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s012.docx",
+        "context": "ry-materials\"> Supplementary Materials Supporting information. HEM3-9-e70073-s012.docx (15.5MB, docx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s008.xlsx\" data-ga-action=\"click_feat_"
+      },
+      {
+        "file": "HEM3-9-e70073-s008.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s008.xlsx",
+        "context": "70073-s012.docx (15.5MB, docx) Supporting information. HEM3-9-e70073-s008.xlsx (154.5KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s005.xlsx\" data-ga-action=\"click_feat"
+      },
+      {
+        "file": "HEM3-9-e70073-s005.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s005.xlsx",
+        "context": "0073-s008.xlsx (154.5KB, xlsx) Supporting information. HEM3-9-e70073-s005.xlsx (4.3MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s004.xlsx\" data-ga-action=\"click_feat_s"
+      },
+      {
+        "file": "HEM3-9-e70073-s004.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s004.xlsx",
+        "context": "e70073-s005.xlsx (4.3MB, xlsx) Supporting information. HEM3-9-e70073-s004.xlsx (1.2MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s001.xlsx\" data-ga-action=\"click_feat_s"
+      },
+      {
+        "file": "HEM3-9-e70073-s001.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s001.xlsx",
+        "context": "e70073-s004.xlsx (1.2MB, xlsx) Supporting information. HEM3-9-e70073-s001.xlsx (3.2MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s003.xlsx\" data-ga-action=\"click_feat_s"
+      },
+      {
+        "file": "HEM3-9-e70073-s003.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s003.xlsx",
+        "context": "e70073-s001.xlsx (3.2MB, xlsx) Supporting information. HEM3-9-e70073-s003.xlsx (1.8MB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s002.xlsx\" data-ga-action=\"click_feat_s"
+      },
+      {
+        "file": "HEM3-9-e70073-s002.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s002.xlsx",
+        "context": "e70073-s003.xlsx (1.8MB, xlsx) Supporting information. HEM3-9-e70073-s002.xlsx (429.3KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s010.xlsx\" data-ga-action=\"click_feat"
+      },
+      {
+        "file": "HEM3-9-e70073-s010.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s010.xlsx",
+        "context": "0073-s002.xlsx (429.3KB, xlsx) Supporting information. HEM3-9-e70073-s010.xlsx (12.1KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s009.xlsx\" data-ga-action=\"click_feat_"
+      },
+      {
+        "file": "HEM3-9-e70073-s009.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s009.xlsx",
+        "context": "70073-s010.xlsx (12.1KB, xlsx) Supporting information. HEM3-9-e70073-s009.xlsx (180.6KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s007.xlsx\" data-ga-action=\"click_fea"
+      },
+      {
+        "file": "HEM3-9-e70073-s007.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s007.xlsx",
+        "context": "073-s009.xlsx (180.6KB, xlsx) Supporting information. HEM3-9-e70073-s007.xlsx (158.2KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s011.xlsx\" data-ga-action=\"click_fea"
+      },
+      {
+        "file": "HEM3-9-e70073-s011.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s011.xlsx",
+        "context": "073-s007.xlsx (158.2KB, xlsx) Supporting information. HEM3-9-e70073-s011.xlsx (99.6KB, xlsx) Supporting information. <a href=\"/articles/instance/11754767/bin/HEM3-9-e70073-s006.xlsx\" data-ga-action=\"click_feat"
+      },
+      {
+        "file": "HEM3-9-e70073-s006.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s006.xlsx",
+        "context": "0073-s011.xlsx (99.6KB, xlsx) Supporting information. HEM3-9-e70073-s006.xlsx (28.2KB, xlsx) Data Availability Statement Proposals for access to EUMDS de‐identified data can be addressed to L.M. Reference genome and annotations are available on Gencod"
+      }
+    ],
+    "data_availability": [
+      "DATA AVAILABILITY STATEMENT Proposals for access to EUMDS de‐identified data can be addressed to L.M. Reference genome and annotations are available on Gencode: https://www.gencodegenes.org/human/release_19.html . Data are available on NCBI's Gene Expression Omnibus (GEO) for methylation array data and RNA‐seq data: DNA methylation profiling of 175 lower‐risk MDS patients: GSE256394 : https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE256394 . Transcriptome profiling of 185 BM MNC RNA lower‐risk MDS patients: GSE220518 : https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220518 . REFERENCES 1. de Swart L, Smith A, Johnston TW, et al. Validation of the revised international prognostic scoring system (IPSS‐R) in patients with lower‐risk myelodysplastic syndromes: a report from the prospective European LeukaemiaNet MDS (EUMDS) registry. Br J Haematol. 2015;170(3):372‐383. 10.1111/bjh.13450 [ DOI ] [ PubMed ] [ Google Scholar ] 2. Malcovati L, Hellström‐Lindberg E, Bowen D, et al. Diagnosis and treatment of primary myelodysplastic syndromes in adults: recommendations from the European LeukemiaNet. Blood. 2013;122(17):2943‐2964. 10.1182/blood-2013-03-492884 [ DOI ] [ PMC free arti"
+    ],
+    "methods_snippets": [
+      "n S1: Table 1 ) was performed using a custom 27‐gene panel of single‐molecule‐tagged molecular inversion probes (smMIPs) on NextSeq500 platform and a 55‐gene panel on NovaSeq for IPSS‐M calculation 32 (Illumina). Variants were called with appreci8 using ≥5% VAF, a minimum of 2 mutated reads. 33 DNA methylation profiling and bioinformatics analysis DNA methylation was analyzed using Infinium MethylationEPIC 850 K BeadChip Array (Illumina; Supporting Information). The methylation level at each CpG was estimated as β ‐values using the ratio of intensities between methylated ( β = 1) and unmethylated ( β = 0) alleles. For unsupervised clustering, CpGs were filtered based on the standard deviation (SD) of normalized β ‐values. The 5000 CpGs with",
+      "cell (BMMNC) fraction using the DNA/RNA Kit (Qiagen). Sequencing of target regions (Supporting Information S1: Table 1 ) was performed using a custom 27‐gene panel of single‐molecule‐tagged molecular inversion probes (smMIPs) on NextSeq500 platform and a 55‐gene panel on NovaSeq for IPSS‐M calculation 32 (Illumina). Variants were called with appreci8 using ≥5% VAF, a minimum of 2 mutated reads. 33 DNA methylation profiling and bioinformatics analysis DNA methylation was analyzed using Infinium MethylationEPIC 850 K BeadChip Array (Illumina; Supporting Information). The methylation level at each CpG was estimated as β ‐values using the ratio of intensities between methylated ( β = 1) and unmethylated ( β = 0) alleles. For unsupervised cluste",
+      "f hypermethylation of their binding motif at target gene enhancers, which is of relevance for leukemic initiation. Among MDS patients with lower‐risk IPSS‐M, this cluster displayed a significantly inferior overall survival ( p &lt; 0.0001). Our study showed that genetic and DNA methylation features of LR‐MDS at early stages may refine risk stratification, therefore offering the frame for a precocious therapeutic intervention. INTRODUCTION Lower‐risk myelodysplastic syndromes (LR‐MDS) are a group of heterogeneous disorders with variable severity of hematopoietic impairment and kinetics of disease progression, making clinical decision‐making difficult in terms of timing and modality of therapeutic intervention. 1 , 2 , 3 , 4 While complicatio",
+      "e 500 highest mean CpGs and the 500 lowest mean CpGs from each cluster after removal of CpG duplicates and hierarchical clustering. Columns represent patient samples. Disease and mutation status are indicated. DNA variant allele frequencies (VAFs) are shown as color shades. Presence or absence of del(5q) is indicated by 1 or 0, respectively, and the number of TP53 mutations (0, 1, 2) per patient is indicated by distinct colors. (C) Bar plots representing the number of the indicated mutation or cytogenetic abnormality in each cluster. A cross‐tabulation of the methylation‐based and the mutation‐based unsupervised clustering methods demonstrated a strong correlation ( Χ 2 = 127.52; p &lt; 10 −5 ). The standardized residuals from the Chi‐squar"
+    ]
+  },
+  "pellagatti_2018": {
+    "pmcid": "PMC6172604",
+    "supp_files": [
+      {
+        "file": "blood843771-suppl1.pdf",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl1.pdf",
+        "context": "ets. Supplementary Material The online version of this article contains a data supplement. Click here for additional data file. (4.9MB, pdf) Click here for additional data file. (21.3KB, xlsx"
+      },
+      {
+        "file": "blood843771-suppl2.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl2.xlsx",
+        "context": "lood843771-suppl1.pdf\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (4.9MB, pdf) Click here for additional data file. (21.3KB, xlsx) Click here for additional data file. (87KB, xlsx"
+      },
+      {
+        "file": "blood843771-suppl3.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl3.xlsx",
+        "context": "d843771-suppl2.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (21.3KB, xlsx) Click here for additional data file. (87KB, xlsx) Click here for additional data file. (76.5KB, xlsx"
+      },
+      {
+        "file": "blood843771-suppl4.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl4.xlsx",
+        "context": "ood843771-suppl3.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (87KB, xlsx) Click here for additional data file. (76.5KB, xlsx) Click here for additional data file. (41.4KB, xl"
+      },
+      {
+        "file": "blood843771-suppl5.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl5.xlsx",
+        "context": "d843771-suppl4.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (76.5KB, xlsx) Click here for additional data file. (41.4KB, xlsx) Click here for additional data file. (36.9KB, xl"
+      },
+      {
+        "file": "blood843771-suppl6.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl6.xlsx",
+        "context": "d843771-suppl5.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (41.4KB, xlsx) Click here for additional data file. (36.9KB, xlsx) Click here for additional data file. (47.5KB, xl"
+      },
+      {
+        "file": "blood843771-suppl7.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl7.xlsx",
+        "context": "d843771-suppl6.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (36.9KB, xlsx) Click here for additional data file. (47.5KB, xlsx) Click here for additional data file. (24.9KB, xl"
+      },
+      {
+        "file": "blood843771-suppl8.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl8.xlsx",
+        "context": "d843771-suppl7.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (47.5KB, xlsx) Click here for additional data file. (24.9KB, xlsx) Click here for additional data file. (98.1KB, xl"
+      },
+      {
+        "file": "blood843771-suppl9.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl9.xlsx",
+        "context": "d843771-suppl8.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (24.9KB, xlsx) Click here for additional data file. (98.1KB, xlsx) Click here for additional data file. (20.8KB,"
+      },
+      {
+        "file": "blood843771-suppl10.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl10.xlsx",
+        "context": "843771-suppl9.xlsx\" data-ga-action=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (98.1KB, xlsx) Click here for additional data file. (20.8KB, xlsx) Acknowledgments This study was funded by Bloodwise (UK) and in part by the European Union FP7 program “SyStemAge”. P.V. acknowledges funding from the Medical Research Council (MRC) Mo"
+      },
+      {
+        "file": "blood843771-suppl1.pdf",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl1.pdf",
+        "context": "/em> Supplementary Materials Click here for additional data file. (4.9MB, pdf) Click here for additional"
+      },
+      {
+        "file": "blood843771-suppl2.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl2.xlsx",
+        "context": "tion=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (4.9MB, pdf) Click here for additional data file. (21.3KB, xlsx) Click here for additiona"
+      },
+      {
+        "file": "blood843771-suppl3.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl3.xlsx",
+        "context": "on=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (21.3KB, xlsx) Click here for additional data file. (87KB, xlsx) Click here for additional"
+      },
+      {
+        "file": "blood843771-suppl4.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl4.xlsx",
+        "context": "tion=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (87KB, xlsx) Click here for additional data file. (76.5KB, xlsx) Click here for additiona"
+      },
+      {
+        "file": "blood843771-suppl5.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl5.xlsx",
+        "context": "on=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (76.5KB, xlsx) Click here for additional data file. (41.4KB, xlsx) Click here for additiona"
+      },
+      {
+        "file": "blood843771-suppl6.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl6.xlsx",
+        "context": "on=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (41.4KB, xlsx) Click here for additional data file. (36.9KB, xlsx) Click here for additiona"
+      },
+      {
+        "file": "blood843771-suppl7.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl7.xlsx",
+        "context": "on=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (36.9KB, xlsx) Click here for additional data file. (47.5KB, xlsx) Click here for additiona"
+      },
+      {
+        "file": "blood843771-suppl8.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl8.xlsx",
+        "context": "on=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (47.5KB, xlsx) Click here for additional data file. (24.9KB, xlsx) Click here for additiona"
+      },
+      {
+        "file": "blood843771-suppl9.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl9.xlsx",
+        "context": "on=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (24.9KB, xlsx) Click here for additional data file. (98.1KB, xlsx) Click here for additio"
+      },
+      {
+        "file": "blood843771-suppl10.xlsx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl10.xlsx",
+        "context": "n=\"click_feat_suppl\" class=\"usa-link\">Click here for additional data file. (98.1KB, xlsx) Click here for additional data file. (20.8KB, xlsx) Articles from Blood are provided here courtesy of The American Society of Hematology"
+      }
+    ],
+    "data_availability": [
+      "Authorship Contribution: A.P., R.N.A., V.S., S. Singh, H.D., and S.R. performed experiments; A.P., A.R., P.H., A.G., P.V., S.K., L.M., M.L.H., A.-C.G., A.D.H., T.L., E.H.-L., M.C., and J. Boultwood provided essential patient samples and clinical data; A.P., R.N.A., V.S., E.S., E.R., A. Sanchi, J. Broxholme, H.L., S.T., A. Schuh, A.H., E.P., C.W.J.S., S. Smith, and J. Boultwood analyzed data; A.P., C.W.J.S., S. Smith, and J. Boultwood designed the research; A.P., R.N.A., V.S., S. Singh, C.W.J.S., S. Smith, and J. Boultwood wrote the paper; and all authors approved the manuscript and the submission. Conflict-of-interest disclosure: The authors declare no competing financial interests. Correspondence: Jacqueline Boultwood, Bloodwise Molecular Haematology Unit, Nuffield Division of Clinical Laboratory Sciences, Radcliffe Department of Medicine, University of Oxford, John Radcliffe Hospital, Oxford OX3 9DU, United Kingdom; e-mail: jacqueline.boultwood@ndcls.ox.ac.uk . REFERENCES 1. Heaney ML, Golde DW. Myelodysplasia. N Engl J Med. 1999;340(21):1649-1660. [ DOI ] [ PubMed ] [ Google Scholar ] 2. Pellagatti A, Boultwood J. The molecular pathogenesis of the myelodysplastic syndromes. Eur "
+    ],
+    "methods_snippets": [
+      "ents identified in monocyte (MON), granulocyte (GRA), and erythroid (ERY) precursor cell populations isolated from SF3B1 (A) and SRSF2 (B) mutant MDS patient samples. (C-H) Ranked heat maps showing the top 15 dysregulated pathways (C,F), top 15 transcriptional regulators (D,G), and top 6 drug/chemical gene sets (E,H) in MON, GRA, and ERY populations of SF3B1 mutant and SRSF2 mutant patients with MDS. Only heat map tiles with a -log10pvalue &gt; 1.3 ( P value &lt; .05) are shown. Within each heat map, dysregulated pathways, transcriptional regulators and drug/chemical names are ranked by the IPA ranking score. We analyzed panels of 120, 164, and 85 genes described in the literature as involved in erythroid, 67 granulocyte 68 and monocyte 69 ",
+      " U2AF1 mutant ( U2AF1 mut), and 2 ZRSR2 mutant (with comutation of SRSF2 ), and 40 had no mutations in splicing factor genes (SFwt), as determined by targeted next-generation sequencing data 8 (supplemental Table 1; supplemental Table 2; supplemental Figure 1A). Granulocytic, monocytic, and erythroid precursors were purified from the BM samples of 11 patients with MDS (7 SF3B1 mut and 4 SRSF2 mut) and 5 healthy control individuals. Mononuclear cells were isolated from BM aspirates using density gradient centrifugation (Biocoll, Biochrom, Germany). After staining with CD34-APC (8G12), CD45-FITC (2D1), and CD14-PE (MφP9) (all from BD Biosciences, San Jose, CA), monocytes/macrophages restricted precursors (CD34 − CD45 + SSC med CD14 + ), granu"
+    ]
+  },
+  "cabezon_2021": {
+    "pmcid": "PMC7809812",
+    "supp_files": [
+      {
+        "file": "13148_2021_1002_MOESM1_ESM.docx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7809812/bin/13148_2021_1002_MOESM1_ESM.docx",
+        "context": "o, IL, USA) was used for all analyses. Supplementary Information 13148_2021_1002_MOESM1_ESM.docx (921.8KB, docx) Additional file 1 . Supplementary information. Acknowledgements The authors would like to thank Diana Domínguez and Lluís Puigdefabregas for their technica"
+      },
+      {
+        "file": "13148_2021_1002_MOESM1_ESM.docx",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7809812/bin/13148_2021_1002_MOESM1_ESM.docx",
+        "context": "/em> Supplementary Materials 13148_2021_1002_MOESM1_ESM.docx (921.8KB, docx) Additional file 1 . Supplementary information. Articles from Clinical Epigenetics are provided here courtesy of <stron"
+      }
+    ],
+    "data_availability": [],
+    "methods_snippets": [
+      "ully methylated (&gt; 0.2 methylation difference, P &lt; 0.05). Up to 8,247 probes met these criteria. Of these, 6,841 probes were more methylated in patient samples than in healthy controls, and 1,406 probes were less methylated in patients (Fig. 1 b). To better understand the differences between patients and healthy controls, we focused our studies on probes that were located in the promoter region, defined from − 2000 to + 500 bp from the transcription start site (TSS). Following the trend of all differentially methylated sites, hypermethylated sites in gene promoters were more frequent than hypomethylated. Specifically, 1213 gene promoters had at least one CpG site more methylated in MDS and sAML patients than in healthy controls, while"
+    ]
+  }
+}

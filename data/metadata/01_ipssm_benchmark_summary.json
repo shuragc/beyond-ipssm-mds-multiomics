@@ -1,0 +1,76 @@
+{
+  "papaemmelab_ipssm": {
+    "files": [
+      ".Rbuildignore",
+      ".github/.gitignore",
+      ".github/workflows/R-CMD-check.yaml",
+      ".github/workflows/classification.yaml",
+      "DESCRIPTION",
+      "LICENSE",
+      "LICENSE.md",
+      "NAMESPACE",
+      "R/IPSSMannotate.R",
+      "R/IPSSMmain.R",
+      "R/IPSSMprocess.R",
+      "R/IPSSMread.R",
+      "R/IPSSMwrapper.R",
+      "R/Nres.R",
+      "README.md",
+      "inst/extdata/IPSSMexample.csv",
+      "inst/extdata/IPSSMexample.xlsx",
+      "man/IPSSMannotate.Rd",
+      "man/IPSSMmain.Rd",
+      "man/IPSSMprocess.Rd",
+      "man/IPSSMread.Rd",
+      "man/IPSSMwrapper.Rd",
+      "man/calculateNres2.Rd",
+      "tests/testthat.R",
+      "tests/testthat/test_ipssm.R",
+      "vignettes/my-vignette.Rmd"
+    ]
+  },
+  "papaemmelab_IPSSMstudy": {
+    "files": [
+      {
+        "path": "IPSSM.html",
+        "size": 5319040
+      },
+      {
+        "path": "IPSSM.ipynb",
+        "size": 4737989
+      },
+      {
+        "path": "README.md",
+        "size": 2313
+      },
+      {
+        "path": "bed/iwg-pm-targets.bed",
+        "size": 108002
+      },
+      {
+        "path": "data/README.md",
+        "size": 1612
+      },
+      {
+        "path": "data/df_clinical.tsv",
+        "size": 734103
+      },
+      {
+        "path": "data/df_cna.tsv",
+        "size": 1867979
+      },
+      {
+        "path": "data/df_mut.tsv",
+        "size": 831683
+      },
+      {
+        "path": "data/maf.tsv",
+        "size": 990233
+      },
+      {
+        "path": "density.png",
+        "size": 116843
+      }
+    ]
+  }
+}

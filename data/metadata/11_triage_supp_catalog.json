@@ -1,0 +1,1609 @@
+[
+  {
+    "file": "HEM3-9-e70073-s001.xlsx",
+    "bytes": 3311271,
+    "sheets": [
+      {
+        "name": "DMR_CpGs",
+        "nrows": 11701,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "AveExpr",
+            "t",
+            "P.Value",
+            "adj.P.Val",
+            "B",
+            "Cl3_AVG",
+            "CTRL_AVG",
+            "deltaBeta",
+            "Strand",
+            "Type",
+            "Regulatory_Region",
+            "Relation_to_CpG_Island",
+            "DMR",
+            "gene CpG"
+          ],
+          [
+            "chr12",
+            "3835876",
+            "3835876",
+            "cg02554272",
+            "0.76323279896916696",
+            "-36.874698530338897",
+            "7.6031578318804802E-31",
+            "1.8344747153604599E-26",
+            "59.022641012081301",
+            "0.88333864237395499",
+            "0.23133549246224799",
+            "0.65200314991170705",
+            "+",
+            "II",
+            "Enhancer",
+            "Open.Sea",
+            "DMR_36",
+            "CRACR2A"
+          ],
+          [
+            "chr16",
+            "85603371",
+            "85603371",
+            "cg26886885",
+            "0.59809482846406004",
+            "-10.173330202236",
+            "2.7669629681692401E-12",
+            "2.6487276729837598E-10",
+            "17.8382593445107",
+            "0.71440481345774498",
+            "8.3007752063453705E-2",
+            "0.63139706139429197",
+            "-",
+            "II",
+            "Enhancer",
+            "Open.Sea",
+            "DMR_457",
+            "NA"
+          ]
+        ]
+      },
+      {
+        "name": "enhancer targets",
+        "nrows": 3064,
+        "preview": [
+          [
+            "deltaBeta",
+            "gene",
+            "id",
+            "baseMean",
+            "log2FoldChange",
+            "lfcSE",
+            "stat",
+            "pvalue",
+            "padj"
+          ],
+          [
+            "HYPER",
+            "TARBP1",
+            "ENSG00000059588",
+            "1982.6245165509499",
+            "-1.54574922525919E-2",
+            "0.28377965371730501",
+            "-5.4470051147466302E-2",
+            "0.95656066887598201",
+            "0.98113872078189002"
+          ],
+          [
+            "HYPER",
+            "GNG4",
+            "ENSG00000168243",
+            "10.6096936242225",
+            "-0.27059518766502599",
+            "0.93122512865522",
+            "-0.29057977425479398",
+            "0.77137273071224199",
+            "0.89123294665411001"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s002.xlsx",
+    "bytes": 439588,
+    "sheets": [
+      {
+        "name": "DMR_CpGs",
+        "nrows": 1881,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "AveExpr",
+            "t",
+            "P.Value",
+            "adj.P.Val",
+            "B",
+            "MDSp_AVG",
+            "CTRL_AVG",
+            "deltaBeta",
+            "Strand",
+            "Type",
+            "Regulatory_Region",
+            "Relation_to_CpG_Island",
+            "DMR",
+            "gene CpG"
+          ],
+          [
+            "chr1",
+            "153751330",
+            "153751330",
+            "cg21961721",
+            "0.86256330299999995",
+            "12.89755999",
+            "3.09E-14",
+            "9.3099999999999999E-10",
+            "22.405908279999998",
+            "0.91260156000000003",
+            "0.67670692099999996",
+            "0.23589463999999999",
+            "-",
+            "II",
+            "Enhancer",
+            "Open.Sea",
+            "DMR_1206",
+            "SLC27A3"
+          ],
+          [
+            "chr1",
+            "161184489",
+            "161184489",
+            "cg16589911",
+            "0.79912461300000004",
+            "11.645574249999999",
+            "4.6700000000000003E-13",
+            "6.2499999999999997E-9",
+            "19.772495159999998",
+            "0.86619385100000001",
+            "0.55001029999999995",
+            "0.31618355100000001",
+            "+",
+            "II",
+            "Intergenic",
+            "Open.Sea",
+            "DMR_78",
+            "NA"
+          ]
+        ]
+      },
+      {
+        "name": "target",
+        "nrows": 479,
+        "preview": [
+          [
+            "deltaBeta",
+            "gene",
+            "id",
+            "baseMean",
+            "log2FoldChange",
+            "lfcSE",
+            "stat",
+            "pvalue",
+            "padj"
+          ],
+          [
+            "HYPER",
+            "MACF1",
+            "ENSG00000127603",
+            "8048.7673097594497",
+            "8.61123247586707E-2",
+            "0.21833278305144899",
+            "0.39440858837208498",
+            "0.69327940403116795",
+            "0.82256453371285299"
+          ],
+          [
+            "HYPER",
+            "CAP1",
+            "ENSG00000131236",
+            "14960.0075320014",
+            "-0.46879067449204898",
+            "0.29324347967879",
+            "-1.59863972084067",
+            "0.10990067853322399",
+            "0.25166299726034003"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s003.xlsx",
+    "bytes": 1878061,
+    "sheets": [
+      {
+        "name": "DMR_CpGs",
+        "nrows": 7326,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "AveExpr",
+            "t",
+            "P.Value",
+            "adj.P.Val",
+            "B",
+            "Cl4_AVG",
+            "CTRL_AVG",
+            "deltaBeta",
+            "Strand",
+            "Type",
+            "Regulatory_Region",
+            "Relation_to_CpG_Island",
+            "DMR",
+            "gene CpG"
+          ],
+          [
+            "chr1",
+            "79472408",
+            "79472408",
+            "cg15084543",
+            "0.65482879233092095",
+            "-9.6192163527391408",
+            "1.3486741283512701E-12",
+            "2.6507372063690701E-9",
+            "18.475721207412299",
+            "0.72982569516589602",
+            "0.22627506184535401",
+            "0.50355063332054195",
+            "-",
+            "I",
+            "Promoter",
+            "Island",
+            "DMR_30",
+            "ELTD1"
+          ],
+          [
+            "chr6",
+            "26758395",
+            "26758395",
+            "cg13826452",
+            "0.71384756079316602",
+            "-10.3052946803369",
+            "1.5121030376424501E-13",
+            "5.3324714007656505E-10",
+            "20.6519150684138",
+            "0.78475675238224796",
+            "0.308652180284129",
+            "0.47610457209811802",
+            "+",
+            "II",
+            "Promoter",
+            "Open.Sea",
+            "DMR_683",
+            "NA"
+          ]
+        ]
+      },
+      {
+        "name": "enhancer targets",
+        "nrows": 767,
+        "preview": [
+          [
+            "deltaBeta",
+            "gene",
+            "id",
+            "baseMean",
+            "log2FoldChange",
+            "lfcSE",
+            "stat",
+            "pvalue",
+            "padj"
+          ],
+          [
+            "HYPO",
+            "SDF4",
+            "ENSG00000078808",
+            "3036.7739148860001",
+            "-0.445069394235515",
+            "0.174502976963676",
+            "-2.5504974297840102",
+            "1.07569317217933E-2",
+            "4.5271023724091398E-2"
+          ],
+          [
+            "HYPER",
+            "ERICH2",
+            "ENSG00000204334",
+            "2.6715562041165",
+            "5.0225232126874202",
+            "1.28474348476091",
+            "3.9093587725973902",
+            "9.2541438265439301E-5",
+            "1.58589072522997E-3"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s004.xlsx",
+    "bytes": 1276157,
+    "sheets": [
+      {
+        "name": "DMR_CpGs",
+        "nrows": 4709,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "AveExpr",
+            "t",
+            "P.Value",
+            "adj.P.Val",
+            "B",
+            "Cl2_AVG",
+            "CTRL_AVG",
+            "deltaBeta",
+            "Strand",
+            "Type",
+            "Regulatory_Region",
+            "Relation_to_CpG_Island",
+            "DMR",
+            "gene CpG"
+          ],
+          [
+            "chr10",
+            "1088606",
+            "1088606",
+            "cg16353907",
+            "0.69433475075219497",
+            "-8.0727204536810397",
+            "3.6637457963114701E-10",
+            "1.27425525318841E-6",
+            "13.0467871447956",
+            "0.75695464174506599",
+            "0.36334389836130798",
+            "0.39361074338375801",
+            "-",
+            "II",
+            "Gene body",
+            "Open.Sea",
+            "DMR_353",
+            "IDI1"
+          ],
+          [
+            "chr10",
+            "1088686",
+            "1088686",
+            "cg11058631",
+            "0.67543799047909203",
+            "-6.3691897729680997",
+            "1.0486890376527801E-7",
+            "3.7261653052171999E-5",
+            "7.4639836420054104",
+            "0.73764709504356396",
+            "0.34661843778116802",
+            "0.391028657262396",
+            "-",
+            "II",
+            "Gene body",
+            "Open.Sea",
+            "DMR_353",
+            "IDI1"
+          ]
+        ]
+      },
+      {
+        "name": "enhancer targets",
+        "nrows": 963,
+        "preview": [
+          [
+            "deltaBeta",
+            "gene",
+            "id",
+            "baseMean",
+            "log2FoldChange",
+            "lfcSE",
+            "stat",
+            "pvalue",
+            "padj"
+          ],
+          [
+            "HYPO",
+            "LZIC",
+            "ENSG00000162441",
+            "583.19035938185198",
+            "-0.15807668907622199",
+            "0.19161979122180101",
+            "-0.82494969892356895",
+            "0.40940014887345899",
+            "0.657129173936155"
+          ],
+          [
+            "HYPO",
+            "TMEM201",
+            "ENSG00000188807",
+            "566.98342605780397",
+            "0.83690218198611799",
+            "0.24504519325065999",
+            "3.4152972800002699",
+            "6.3712434603468504E-4",
+            "1.41000088825518E-2"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s005.xlsx",
+    "bytes": 4484953,
+    "sheets": [
+      {
+        "name": "DMR_CpGs",
+        "nrows": 16086,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "AveExpr",
+            "t",
+            "P.Value",
+            "adj.P.Val",
+            "B",
+            "Cl1_AVG",
+            "CTRL_AVG",
+            "deltaBeta",
+            "Strand",
+            "Type",
+            "Regulatory_Region",
+            "Relation_to_CpG_Island",
+            "DMR",
+            "gene CpG"
+          ],
+          [
+            "chr14",
+            "61227118",
+            "61227118",
+            "cg00789960",
+            "0.63161953540091997",
+            "-8.2022174172848104",
+            "5.73683967554604E-12",
+            "2.0466908144826598E-9",
+            "16.772615216122201",
+            "0.66901274346763895",
+            "0.27371311533375398",
+            "0.39529962813388497",
+            "+",
+            "II",
+            "Enhancer",
+            "Open.Sea",
+            "DMR_4681",
+            "MNAT1"
+          ],
+          [
+            "chr9",
+            "128099545",
+            "128099545",
+            "cg16683571",
+            "0.68954827293991205",
+            "-7.8724388035741297",
+            "2.39495408309177E-11",
+            "6.2734237374009503E-9",
+            "15.3583383189596",
+            "0.72686658401924897",
+            "0.33235872403769101",
+            "0.39450785998155802",
+            "-",
+            "II",
+            "Gene body",
+            "Open.Sea",
+            "DMR_6522",
+            "GAPVD1"
+          ]
+        ]
+      },
+      {
+        "name": "enhancer targets",
+        "nrows": 3799,
+        "preview": [
+          [
+            "deltaBeta",
+            "gene",
+            "id",
+            "baseMean",
+            "log2FoldChange",
+            "lfcSE",
+            "stat",
+            "pvalue",
+            "padj"
+          ],
+          [
+            "HYPER",
+            "KIFAP3",
+            "ENSG00000075945",
+            "568.12650739757999",
+            "-0.51385469974419695",
+            "0.22360723513922401",
+            "-2.2980235832899498",
+            "2.1560446916722702E-2",
+            "7.8148327593536404E-2"
+          ],
+          [
+            "HYPER",
+            "PRRX1",
+            "ENSG00000116132",
+            "12.9140601819329",
+            "-0.75914013903913402",
+            "1.07352137181086",
+            "-0.70714953514021095",
+            "0.47947355557584798",
+            "0.64290334237462199"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s006.xlsx",
+    "bytes": 28856,
+    "sheets": [
+      {
+        "name": "C1_enhancer_hypoM",
+        "nrows": 43,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "target_w/o_log",
+            "AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer Distance From Peak(sequence,strand)",
+            "Arnt:Ahr(bHLH)/MCF7-Arnt-ChIP-Seq(Lo_et_al.)/Homer Distance From Peak(sequence,strand)",
+            "Ascl1(bHLH)/NeuralTubes-Ascl1-ChIP-Seq(GSE55840)/Homer Distance From Peak(sequence,strand)",
+            "Ascl2(bHLH)/ESC-Ascl2-ChIP-Seq(GSE97712)/Homer Distance From Peak(sequence,strand)",
+            "Atoh1(bHLH)/Cerebellum-Atoh1-ChIP-Seq(GSE22111)/Homer Distance From Peak(sequence,strand)",
+            "Bapx1(Homeobox)/VertebralCol-Bapx1-ChIP-Seq(GSE36672)/Homer Distance From Peak(sequence,strand)",
+            "BHLHA15(bHLH)/NIH3T3-BHLHB8.HA-ChIP-Seq(GSE119782)/Homer Distance From Peak(sequence,strand)",
+            "bHLHE41(bHLH)/proB-Bhlhe41-ChIP-Seq(GSE93764)/Homer Distance From Peak(sequence,strand)",
+            "BMAL1(bHLH)/Liver-Bmal1-ChIP-Seq(GSE39860)/Homer Distance From Peak(sequence,strand)",
+            "BMYB(HTH)/Hela-BMYB-ChIP-Seq(GSE27030)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "1148315",
+            "1148315",
+            "cg01437515",
+            "-0.18606930799999999",
+            "+",
+            "B3GALT6(-1,025);TNFRSF18(-1,504)",
+            "B3GALT6;TNFRSF18",
+            "-7(CCATCTGCGT,-)",
+            "-9(GCCCATCTGC,+)",
+            "-8(CCCATCTGCG,+)",
+            "-8(CCCATCTG,+),-6(CATCTGCG,-)",
+            "-8(CCCATCTGCG,+)",
+            "-9(GCCCATCTGC,-),-7(CCATCTGCGT,+)"
+          ],
+          [
+            "chr1",
+            "209897658",
+            "209897658",
+            "cg02947427",
+            "-0.113833266",
+            "-",
+            "G0S2(3,549)",
+            "G0S2",
+            "-7(TCCTCACGTCAG,+),-5(CTCACGTCAGTC,-)",
+            "-4(TCACGTCA,-)"
+          ]
+        ]
+      },
+      {
+        "name": "C2_enhancer_hypoM",
+        "nrows": 20,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "target_w/o_log",
+            "AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer Distance From Peak(sequence,strand)",
+            "Bapx1(Homeobox)/VertebralCol-Bapx1-ChIP-Seq(GSE36672)/Homer Distance From Peak(sequence,strand)",
+            "BMAL1(bHLH)/Liver-Bmal1-ChIP-Seq(GSE39860)/Homer Distance From Peak(sequence,strand)",
+            "BMYB(HTH)/Hela-BMYB-ChIP-Seq(GSE27030)/Homer Distance From Peak(sequence,strand)",
+            "CEBP(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer Distance From Peak(sequence,strand)",
+            "CLOCK(bHLH)/Liver-Clock-ChIP-Seq(GSE39860)/Homer Distance From Peak(sequence,strand)",
+            "c-Myc(bHLH)/LNCAP-cMyc-ChIP-Seq(Unpublished)/Homer Distance From Peak(sequence,strand)",
+            "c-Myc(bHLH)/mES-cMyc-ChIP-Seq(GSE11431)/Homer Distance From Peak(sequence,strand)",
+            "CRX(Homeobox)/Retina-Crx-ChIP-Seq(GSE20012)/Homer Distance From Peak(sequence,strand)",
+            "Gata2(Zf)/K562-GATA2-ChIP-Seq(GSE18829)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "15653236",
+            "15653236",
+            "cg11040546",
+            "-0.133702776",
+            "+",
+            "HSPB7(-5,326)",
+            "HSPB7",
+            "-7(GGAAGAGCGC,+)"
+          ],
+          [
+            "chr11",
+            "1989850",
+            "1989850",
+            "cg27617775",
+            "-0.13778336699999999",
+            "+",
+            "CDKN1C(2,077)",
+            "CDKN1C",
+            "-4(ACCTCGTGCCTG,-)"
+          ]
+        ]
+      },
+      {
+        "name": "C3_enhancer_hypoM",
+        "nrows": 3,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "target_w/o_log",
+            "Maz(Zf)/HepG2-Maz-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Tgif1(Homeobox)/mES-Tgif1-ChIP-Seq(GSE55404)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr14",
+            "100485810",
+            "100485810",
+            "cg00218090",
+            "-0.16708046100000001",
+            "-",
+            "DLK1(4,134);EML1(1,841)",
+            "DLK1;EML1",
+            "-10(GCTGACAA,-),-9(CTGACAAG,+)"
+          ],
+          [
+            "chr4",
+            "15480643",
+            "15480643",
+            "cg18797590",
+            "-0.311373499",
+            "-",
+            "CC2D2A(2,277)",
+            "CC2D2A",
+            "-5(CCCCCGCC,-)"
+          ]
+        ]
+      },
+      {
+        "name": "C4_enhancer_hypoM",
+        "nrows": 7,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "target_w/o_log",
+            "AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer Distance From Peak(sequence,strand)",
+            "AP-2gamma(AP2)/MCF7-TFAP2C-ChIP-Seq(GSE21234)/Homer Distance From Peak(sequence,strand)",
+            "AP-2alpha(AP2)/Hela-AP2alpha-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Ascl2(bHLH)/ESC-Ascl2-ChIP-Seq(GSE97712)/Homer Distance From Peak(sequence,strand)",
+            "Atf3(bZIP)/GBM-ATF3-ChIP-Seq(GSE33912)/Homer Distance From Peak(sequence,strand)",
+            "Bach2(bZIP)/OCILy7-Bach2-ChIP-Seq(GSE44420)/Homer Distance From Peak(sequence,strand)",
+            "BATF(bZIP)/Th17-BATF-ChIP-Seq(GSE39756)/Homer Distance From Peak(sequence,strand)",
+            "BHLHA15(bHLH)/NIH3T3-BHLHB8.HA-ChIP-Seq(GSE119782)/Homer Distance From Peak(sequence,strand)",
+            "bHLHE40(bHLH)/HepG2-BHLHE40-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "bHLHE41(bHLH)/proB-Bhlhe41-ChIP-Seq(GSE93764)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "1148315",
+            "1148315",
+            "cg01437515",
+            "-0.245644215",
+            "+",
+            "B3GALT6(-1,509)",
+            "B3GALT6",
+            "-7(CCATCTGCGT,-)",
+            "-9(GCCCATCTGC,+)",
+            "-8(CCCATCTGCG,+)",
+            "-8(CCCATCTG,+),-6(CATCTGCG,-)",
+            "-8(CCCATCTGCG,+)",
+            "-9(GCCCATCTGC,-),-7(CCATCTGCGT,+)"
+          ],
+          [
+            "chr1",
+            "8258113",
+            "8258113",
+            "cg06665786",
+            "-0.146992763",
+            "-",
+            "ERRFI1(2,059)",
+            "ERRFI1",
+            "-7(TGGACACGTGCT,+),-5(GACACGTGCTTT,-)",
+            "-6(GGACACGTGC,-),-4(ACACGTGCTT,+)",
+            "-6(GGACACGTGC,-),-4(ACACGTGCTT,+)",
+            "-5(GACACGTG,+),-3(CACGTGCT,-)",
+            "-5(GACACGTG,+),-3(CACGTGCT,-)",
+            "-5(GACACGTG,+),-3(CACGTGCT,-)",
+            "-6(GGACACGTGC,+),-4(ACACGTGCTT,-)",
+            "-6(GGACACGTGC,-)",
+            "-4(ACACGTGC,+)",
+            "-7(TGGACACGTGCT,-),-5(GACACGTGCTTT,+)"
+          ]
+        ]
+      },
+      {
+        "name": "MDSp_enhancer_hypoM",
+        "nrows": 14,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "BHLHA15(bHLH)/NIH3T3-BHLHB8.HA-ChIP-Seq(GSE119782)/Homer Distance From Peak(sequence,strand,conservation)",
+            "bHLHE41(bHLH)/proB-Bhlhe41-ChIP-Seq(GSE93764)/Homer Distance From Peak(sequence,strand,conservation)",
+            "CRX(Homeobox)/Retina-Crx-ChIP-Seq(GSE20012)/Homer Distance From Peak(sequence,strand,conservation)",
+            "E2F3(E2F)/MEF-E2F3-ChIP-Seq(GSE71376)/Homer Distance From Peak(sequence,strand,conservation)",
+            "E2F6(E2F)/Hela-E2F6-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Egr1(Zf)/K562-Egr1-ChIP-Seq(GSE32465)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Egr2(Zf)/Thymocytes-Egr2-ChIP-Seq(GSE34254)/Homer Distance From Peak(sequence,strand,conservation)",
+            "EHF(ETS)/LoVo-EHF-ChIP-Seq(GSE49402)/Homer Distance From Peak(sequence,strand,conservation)",
+            "ELF1(ETS)/Jurkat-ELF1-ChIP-Seq(SRA014231)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Elf4(ETS)/BMDM-Elf4-ChIP-Seq(GSE88699)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Elk4(ETS)/Hela-Elk4-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand,conservation)"
+          ],
+          [
+            "chr1",
+            "1148315",
+            "1148315",
+            "cg01437515",
+            "-0.23494242",
+            "+",
+            "B3GALT6(-1,245)",
+            "-7(CCATCTGCGT,-)",
+            "-9(GCCCATCTGC,+)",
+            "-8(CCCATCTGCG,+)",
+            "-8(CCCATCTG,+),-6(CATCTGCG,-)",
+            "-8(CCCATCTGCG,+)",
+            "-9(GCCCATCTGC,-),-7(CCATCTGCGT,+)"
+          ],
+          [
+            "chr19",
+            "14591301",
+            "14591301",
+            "cg19517476",
+            "-0.210200066",
+            "-",
+            "unknown",
+            "-7(CGCCCCCGCA,-)",
+            "-9(CCCGCCCCCGCA,-)",
+            "-8(CCGCCCCCGCAG,+)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s007.xlsx",
+    "bytes": 162002,
+    "sheets": [
+      {
+        "name": "C1",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 17)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 47328)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "RUNX-AML(Runt)/CD4+-PolII-ChIP-Seq(Barski_et_al.)/Homer",
+            "Runt",
+            "GCTGTGGTTW",
+            "0.01",
+            "-5.9219999999999997",
+            "1",
+            "6",
+            "0.35289999999999999",
+            "4240.6000000000004",
+            "8.9599999999999999E-2"
+          ],
+          [
+            "ISRE(IRF)/ThioMac-LPS-Expression(GSE23622)/Homer",
+            "IRF",
+            "AGTTTCASTTTC",
+            "0.01",
+            "-5.1360000000000001",
+            "1",
+            "2",
+            "0.1176",
+            "322.10000000000002",
+            "6.7999999999999996E-3"
+          ]
+        ]
+      },
+      {
+        "name": "C2",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 145)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 47637)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "Gata1(Zf)/K562-GATA1-ChIP-Seq(GSE18829)/Homer",
+            "Zf",
+            "SAGATAAGRV",
+            "1.0000000000000001E-15",
+            "-36.14",
+            "0",
+            "39",
+            "0.26900000000000002",
+            "2701",
+            "5.67E-2"
+          ],
+          [
+            "Gata4(Zf)/Heart-Gata4-ChIP-Seq(GSE35151)/Homer",
+            "Zf",
+            "NBWGATAAGR",
+            "1.0000000000000001E-15",
+            "-34.72",
+            "0",
+            "50",
+            "0.3448",
+            "4699.7",
+            "9.8599999999999993E-2"
+          ]
+        ]
+      },
+      {
+        "name": "C3",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 7)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 93492)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "Max(bHLH)/K562-Max-ChIP-Seq(GSE31477)/Homer",
+            "bHLH",
+            "RCCACGTGGYYN",
+            "1E-3",
+            "-7.452",
+            "0.25530000000000003",
+            "4",
+            "0.57140000000000002",
+            "6217.2",
+            "6.6500000000000004E-2"
+          ],
+          [
+            "MNT(bHLH)/HepG2-MNT-ChIP-Seq(Encode)/Homer",
+            "bHLH",
+            "DGCACACGTG",
+            "0.01",
+            "-5.8890000000000002",
+            "0.60940000000000005",
+            "4",
+            "0.57140000000000002",
+            "9391.9",
+            "0.1004"
+          ]
+        ]
+      },
+      {
+        "name": "C4",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 72)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 45358)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "SCL(bHLH)/HPC7-Scl-ChIP-Seq(GSE13511)/Homer",
+            "bHLH",
+            "AVCAGCTG",
+            "1.0000000000000001E-5",
+            "-11.91",
+            "3.0000000000000001E-3",
+            "57",
+            "0.79169999999999996",
+            "24388.799999999999",
+            "0.53769999999999996"
+          ],
+          [
+            "Jun-AP1(bZIP)/K562-cJun-ChIP-Seq(GSE31477)/Homer",
+            "bZIP",
+            "GATGASTCATCN",
+            "1E-4",
+            "-11.28",
+            "3.0000000000000001E-3",
+            "9",
+            "0.125",
+            "896",
+            "1.9800000000000002E-2"
+          ]
+        ]
+      },
+      {
+        "name": "MDSp",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 41)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 49362)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "Rfx5(HTH)/GM12878-Rfx5-ChIP-Seq(GSE31477)/Homer",
+            "HTH",
+            "SCCTAGCAACAG",
+            "1E-4",
+            "-9.4619999999999997",
+            "3.4200000000000001E-2",
+            "8",
+            "0.1951",
+            "1732.6",
+            "3.5099999999999999E-2"
+          ],
+          [
+            "Barx1(Homeobox)/Stomach-Barx1.3xFlag-ChIP-Seq(GSE69483)/Homer",
+            "Homeobox",
+            "AAACMATTAN",
+            "1E-3",
+            "-7.915",
+            "8.0399999999999999E-2",
+            "6",
+            "0.14630000000000001",
+            "1155.4000000000001",
+            "2.3400000000000001E-2"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s008.xlsx",
+    "bytes": 158212,
+    "sheets": [
+      {
+        "name": "27-gene smMIPS panel",
+        "nrows": 115,
+        "preview": [
+          [
+            "smMIPS"
+          ],
+          [
+            "27-gene panel",
+            "Hotspots",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Gene",
+            "ENST",
+            "Exon",
+            "codon start",
+            "codon end",
+            "chr",
+            "start",
+            "end",
+            "Length"
+          ]
+        ]
+      },
+      {
+        "name": "55-gene panel",
+        "nrows": 3672,
+        "preview": [
+          [
+            "55- gene Panel",
+            "Chr",
+            "Start",
+            "End",
+            "AMPL",
+            "Gene"
+          ],
+          [
+            "APH1A",
+            "chr1",
+            "36931448",
+            "36931626",
+            "AMPL4970446009",
+            "NA"
+          ],
+          [
+            "ASXL1",
+            "chr1",
+            "36931627",
+            "36931823",
+            "AMPL5152148550",
+            "CSF3R"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s009.xlsx",
+    "bytes": 184963,
+    "sheets": [
+      {
+        "name": "C1_enhancer_hyperM",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 1997)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 46727)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "CEBP(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer",
+            "bZIP",
+            "ATTGCGCAAC",
+            "9.9999999999999994E-152",
+            "-348.5",
+            "0",
+            "628",
+            "0.3145",
+            "4691.3999999999996",
+            "0.1004"
+          ],
+          [
+            "NFIL3(bZIP)/HepG2-NFIL3-ChIP-Seq(Encode)/Homer",
+            "bZIP",
+            "VTTACGTAAYNNNNN",
+            "9.9999999999999994E-107",
+            "-245.7",
+            "0",
+            "466",
+            "0.2334",
+            "3496.8",
+            "7.4899999999999994E-2"
+          ]
+        ]
+      },
+      {
+        "name": "C2_enhancer_hyperM",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 671)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 46995)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "CEBP(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer",
+            "bZIP",
+            "ATTGCGCAAC",
+            "9.9999999999999998E-46",
+            "-104.8",
+            "0",
+            "203",
+            "0.30249999999999999",
+            "4817",
+            "0.10249999999999999"
+          ],
+          [
+            "CEBP:AP1(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer",
+            "bZIP",
+            "DRTGTTGCAA",
+            "1.0000000000000001E-30",
+            "-69.14",
+            "0",
+            "165",
+            "0.24590000000000001",
+            "4402.3999999999996",
+            "9.3700000000000006E-2"
+          ]
+        ]
+      },
+      {
+        "name": "C3_enhancer_hyperM",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 3878)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 44974)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "ERG(ETS)/VCaP-ERG-ChIP-Seq(GSE14097)/Homer",
+            "ETS",
+            "ACAGGAAGTG",
+            "9.9999999999999995E-214",
+            "-492.1",
+            "0",
+            "1619",
+            "0.41749999999999998",
+            "8882.2999999999993",
+            "0.19750000000000001"
+          ],
+          [
+            "ETV1(ETS)/GIST48-ETV1-ChIP-Seq(GSE22441)/Homer",
+            "ETS",
+            "AACCGGAAGT",
+            "1E-194",
+            "-448.6",
+            "0",
+            "1417",
+            "0.3654",
+            "7473.6",
+            "0.16619999999999999"
+          ]
+        ]
+      },
+      {
+        "name": "C4_enhancer_hyperM",
+        "nrows": 442,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 755)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 47039)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "CEBP(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer",
+            "bZIP",
+            "ATTGCGCAAC",
+            "9.9999999999999996E-24",
+            "-53.97",
+            "0",
+            "156",
+            "0.20660000000000001",
+            "4083",
+            "8.6800000000000002E-2"
+          ],
+          [
+            "CEBP:AP1(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer",
+            "bZIP",
+            "DRTGTTGCAA",
+            "9.9999999999999995E-21",
+            "-47.99",
+            "0",
+            "144",
+            "0.19070000000000001",
+            "3832.7",
+            "8.14E-2"
+          ]
+        ]
+      },
+      {
+        "name": "MDSp_enhancer_hyperM",
+        "nrows": 441,
+        "preview": [
+          [
+            "Motif Name",
+            "Family",
+            "Consensus",
+            "P-value",
+            "Log P-value",
+            "q-value (Benjamini)",
+            "# of Target Sequences with Motif(of 1154)",
+            "% of Target Sequences with Motif",
+            "# of Background Sequences with Motif(of 46774)",
+            "% of Background Sequences with Motif"
+          ],
+          [
+            "CEBP(bZIP)/ThioMac-CEBPb-ChIP-Seq(GSE21512)/Homer",
+            "bZIP",
+            "ATTGCGCAAC",
+            "1E-70",
+            "-162",
+            "0",
+            "316",
+            "0.27379999999999999",
+            "4279.8",
+            "9.1499999999999998E-2"
+          ],
+          [
+            "NFIL3(bZIP)/HepG2-NFIL3-ChIP-Seq(Encode)/Homer",
+            "bZIP",
+            "VTTACGTAAYNNNNN",
+            "9.9999999999999993E-40",
+            "-90.26",
+            "0",
+            "212",
+            "0.1837",
+            "3151.9",
+            "6.7400000000000002E-2"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s010.xlsx",
+    "bytes": 12393,
+    "sheets": [
+      {
+        "name": "Feuil1",
+        "nrows": 68,
+        "preview": [
+          [
+            "CYBERSORT"
+          ],
+          [
+            "Cluster",
+            "mean_HSC_A",
+            "mean_CMP_A",
+            "mean_MEP_A",
+            "mean_GMP",
+            "mean_PreBNK",
+            "mean_MLP",
+            "mean_MPP",
+            "Wilcoxon test with Benjamini-Hochberg multiple testing correction for adjusted P-values"
+          ],
+          [
+            "1",
+            "2.65041203919942E-2",
+            "1.7857927367446701E-2",
+            "0.45460507434833097",
+            "0.97320458762794604",
+            "2.9111189493140203E-4",
+            "0.35929565892512799",
+            "0"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "file": "HEM3-9-e70073-s011.xlsx",
+    "bytes": 101993,
+    "sheets": [
+      {
+        "name": "C1_enhancer_hyperM",
+        "nrows": 431,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer Distance From Peak(sequence,strand)",
+            "AP-2gamma(AP2)/MCF7-TFAP2C-ChIP-Seq(GSE21234)/Homer Distance From Peak(sequence,strand)",
+            "AP-2alpha(AP2)/Hela-AP2alpha-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Ap4(bHLH)/AML-Tfap4-ChIP-Seq(GSE45738)/Homer Distance From Peak(sequence,strand)",
+            "AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer Distance From Peak(sequence,strand)",
+            "Arnt:Ahr(bHLH)/MCF7-Arnt-ChIP-Seq(Lo_et_al.)/Homer Distance From Peak(sequence,strand)",
+            "Ascl1(bHLH)/NeuralTubes-Ascl1-ChIP-Seq(GSE55840)/Homer Distance From Peak(sequence,strand)",
+            "Ascl2(bHLH)/ESC-Ascl2-ChIP-Seq(GSE97712)/Homer Distance From Peak(sequence,strand)",
+            "Atf1(bZIP)/K562-ATF1-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Atf2(bZIP)/3T3L1-Atf2-ChIP-Seq(GSE56872)/Homer Distance From Peak(sequence,strand)",
+            "Atf3(bZIP)/GBM-ATF3-ChIP-Seq(GSE33912)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "847816",
+            "847816",
+            "cg12549180",
+            "0.10177786699999999",
+            "-",
+            "LINC01128(1,233)",
+            "-1(CGGCACTCAG,-)",
+            "0(GGCACTCAGG,+)",
+            "0(GGCACTCAGG,-)",
+            "-1(CGGCACTCAG,+)",
+            "-1(CGGCACTCAG,+)"
+          ],
+          [
+            "chr1",
+            "8180911",
+            "8180911",
+            "cg02764373",
+            "0.12832786800000001",
+            "+",
+            "ERRFI1(1,286)",
+            "-10(TTTCATGCAA,+)",
+            "-3(CAACGGAT,-)"
+          ]
+        ]
+      },
+      {
+        "name": "C2_enhancer_hyperM",
+        "nrows": 38,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer Distance From Peak(sequence,strand)",
+            "BMYB(HTH)/Hela-BMYB-ChIP-Seq(GSE27030)/Homer Distance From Peak(sequence,strand)",
+            "CRX(Homeobox)/Retina-Crx-ChIP-Seq(GSE20012)/Homer Distance From Peak(sequence,strand)",
+            "Egr1(Zf)/K562-Egr1-ChIP-Seq(GSE32465)/Homer Distance From Peak(sequence,strand)",
+            "Elk1(ETS)/Hela-Elk1-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Elk4(ETS)/Hela-Elk4-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Unknown-ESC-element(?)/mES-Nanog-ChIP-Seq(GSE11724)/Homer Distance From Peak(sequence,strand)",
+            "ETV4(ETS)/HepG2-ETV4-ChIP-Seq(ENCODE)/Homer Distance From Peak(sequence,strand)",
+            "EWS:FLI1-fusion(ETS)/SK_N_MC-EWS:FLI1-ChIP-Seq(SRA014231)/Homer Distance From Peak(sequence,strand)",
+            "Fli1(ETS)/CD8-FLI-ChIP-Seq(GSE20898)/Homer Distance From Peak(sequence,strand)",
+            "HIC1(Zf)/Treg-ZBTB29-ChIP-Seq(GSE99889)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "236106938",
+            "236106938",
+            "cg04364764",
+            "0.124703195",
+            "+",
+            "RBM34(1,227)",
+            "-9(TTTAAGCC,+)",
+            "-7(TAAGCCAC,+)",
+            "-2(CACGCTGTGT,+)"
+          ],
+          [
+            "chr10",
+            "71097507",
+            "71097507",
+            "cg24245397",
+            "0.224115702",
+            "-",
+            "SRGN(1,243)",
+            "-10(AACAGCAGGCGT,+)",
+            "-5(CAGGCGTGACTG,-)",
+            "-10(AACAGCAGGC,-)",
+            "-10(AACAGCAG,+),-8(CAGCAGGC,-)",
+            "-4(AGGCGTGA,+)"
+          ]
+        ]
+      },
+      {
+        "name": "C3_enhancer_hyperM",
+        "nrows": 244,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "AP-1(bZIP)/ThioMac-PU.1-ChIP-Seq(GSE21512)/Homer Distance From Peak(sequence,strand)",
+            "AP-2gamma(AP2)/MCF7-TFAP2C-ChIP-Seq(GSE21234)/Homer Distance From Peak(sequence,strand)",
+            "Ap4(bHLH)/AML-Tfap4-ChIP-Seq(GSE45738)/Homer Distance From Peak(sequence,strand)",
+            "AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer Distance From Peak(sequence,strand)",
+            "Arnt:Ahr(bHLH)/MCF7-Arnt-ChIP-Seq(Lo_et_al.)/Homer Distance From Peak(sequence,strand)",
+            "Ascl1(bHLH)/NeuralTubes-Ascl1-ChIP-Seq(GSE55840)/Homer Distance From Peak(sequence,strand)",
+            "Ascl2(bHLH)/ESC-Ascl2-ChIP-Seq(GSE97712)/Homer Distance From Peak(sequence,strand)",
+            "Atf1(bZIP)/K562-ATF1-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Atf2(bZIP)/3T3L1-Atf2-ChIP-Seq(GSE56872)/Homer Distance From Peak(sequence,strand)",
+            "Atf3(bZIP)/GBM-ATF3-ChIP-Seq(GSE33912)/Homer Distance From Peak(sequence,strand)",
+            "Atf7(bZIP)/3T3L1-Atf7-ChIP-Seq(GSE56872)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "44267204",
+            "44267204",
+            "cg08818087",
+            "0.51634866099999999",
+            "+",
+            "CCDC24(-1,125)",
+            "-4(TGCACGTC,-)",
+            "-3(GCACGTCA,-)",
+            "-9(CCAACTGCAC,-)",
+            "-8(CAACTGCA,-)"
+          ],
+          [
+            "chr1",
+            "23799120",
+            "23799120",
+            "cg11376292",
+            "0.39555677900000003",
+            "-",
+            "E2F2(2,068);ID3(-1,461)",
+            "-10(TTATCTGTGCGGTCCTGGCA,-)"
+          ]
+        ]
+      },
+      {
+        "name": "C4_enhancer_hyperM",
+        "nrows": 68,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "Ap4(bHLH)/AML-Tfap4-ChIP-Seq(GSE45738)/Homer Distance From Peak(sequence,strand)",
+            "Arnt:Ahr(bHLH)/MCF7-Arnt-ChIP-Seq(Lo_et_al.)/Homer Distance From Peak(sequence,strand)",
+            "Ascl1(bHLH)/NeuralTubes-Ascl1-ChIP-Seq(GSE55840)/Homer Distance From Peak(sequence,strand)",
+            "Ascl2(bHLH)/ESC-Ascl2-ChIP-Seq(GSE97712)/Homer Distance From Peak(sequence,strand)",
+            "Atf1(bZIP)/K562-ATF1-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand)",
+            "Atf7(bZIP)/3T3L1-Atf7-ChIP-Seq(GSE56872)/Homer Distance From Peak(sequence,strand)",
+            "Atoh1(bHLH)/Cerebellum-Atoh1-ChIP-Seq(GSE22111)/Homer Distance From Peak(sequence,strand)",
+            "Bapx1(Homeobox)/VertebralCol-Bapx1-ChIP-Seq(GSE36672)/Homer Distance From Peak(sequence,strand)",
+            "BHLHA15(bHLH)/NIH3T3-BHLHB8.HA-ChIP-Seq(GSE119782)/Homer Distance From Peak(sequence,strand)",
+            "bHLHE41(bHLH)/proB-Bhlhe41-ChIP-Seq(GSE93764)/Homer Distance From Peak(sequence,strand)",
+            "BMYB(HTH)/Hela-BMYB-ChIP-Seq(GSE27030)/Homer Distance From Peak(sequence,strand)"
+          ],
+          [
+            "chr1",
+            "236107209",
+            "236107209",
+            "cg20863821",
+            "0.138655153",
+            "-",
+            "RBM34(1,788)",
+            "-3(TCCGGAAGAG,-)",
+            "-3(TCCGGAAGAG,-)",
+            "-3(TCCGGAAGAG,+)",
+            "-3(TCCGGAAGAG,-)"
+          ],
+          [
+            "chr1",
+            "167570711",
+            "167570711",
+            "cg27284693",
+            "0.14569374600000001",
+            "-",
+            "MPZL1(-1,274)",
+            "-6(TCAGACGG,-)"
+          ]
+        ]
+      },
+      {
+        "name": "MDSp_enhancer_hyperM",
+        "nrows": 76,
+        "preview": [
+          [
+            "chrom",
+            "start",
+            "end",
+            "CpG",
+            "deltaBeta",
+            "Strand",
+            "Global_enhancer_targets_HGNC",
+            "AR-halfsite(NR)/LNCaP-AR-ChIP-Seq(GSE27824)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Arnt:Ahr(bHLH)/MCF7-Arnt-ChIP-Seq(Lo_et_al.)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Atf1(bZIP)/K562-ATF1-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Atf4(bZIP)/MEF-Atf4-ChIP-Seq(GSE35681)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Atf7(bZIP)/3T3L1-Atf7-ChIP-Seq(GSE56872)/Homer Distance From Peak(sequence,strand,conservation)",
+            "Bapx1(Homeobox)/VertebralCol-Bapx1-ChIP-Seq(GSE36672)/Homer Distance From Peak(sequence,strand,conservation)",
+            "bHLHE40(bHLH)/HepG2-BHLHE40-ChIP-Seq(GSE31477)/Homer Distance From Peak(sequence,strand,conservation)",
+            "bHLHE41(bHLH)/proB-Bhlhe41-ChIP-Seq(GSE93764)/Homer Distance From Peak(sequence,strand,conservation)",
+            "BMAL1(bHLH)/Liver-Bmal1-ChIP-Seq(GSE39860)/Homer Distance From Peak(sequence,strand,conservation)",
+            "BMYB(HTH)/Hela-BMYB-ChIP-Seq(GSE27030)/Homer Distance From Peak(sequence,strand,conservation)",
+            "CDX4(Homeobox)/ZebrafishEmbryos-Cdx4.Myc-ChIP-Seq(GSE48254)/Homer Distance From Peak(sequence,strand,conservation)"
+          ],
+          [
+            "chr1",
+            "236096728",
+            "236096728",
+            "cg10236780",
+            "0.369847325",
+            "+",
+            "GPR137B(-1,016)",
+            "-10(AACCACTCTG,-)",
+            "-10(AACCACTCTG,+)"
+          ],
+          [
+            "chr1",
+            "167874526",
+            "167874526",
+            "cg15886450",
+            "0.296328706",
+            "+",
+            "MPZL1(-1,341)",
+            "0(CGGCCTGC,+)"
+          ]
+        ]
+      }
+    ]
+  }
+]

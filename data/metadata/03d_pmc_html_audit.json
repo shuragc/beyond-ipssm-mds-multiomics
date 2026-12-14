@@ -1,0 +1,271 @@
+{
+  "triage_mds_2025": {
+    "pmcid": "PMC11754767",
+    "html_len": 306209,
+    "supp_hrefs": [
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s001.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s002.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s003.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s004.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s005.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s006.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s007.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s008.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s009.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s010.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s011.xlsx",
+      "/articles/instance/11754767/bin/HEM3-9-e70073-s012.docx",
+      "figure/hem370073-fig-0001/",
+      "figure/hem370073-fig-0002/",
+      "figure/hem370073-fig-0003/",
+      "figure/hem370073-fig-0004/",
+      "figure/hem370073-fig-0005/",
+      "https://doi.org/10.1002/hem3.70073",
+      "https://doi.org/10.1182/blood-2008-06-163246",
+      "https://doi.org/10.1182/blood-2009-01-200519",
+      "https://doi.org/10.1182/blood-2009-05-224352",
+      "https://doi.org/10.1182/blood-2013-03-492884",
+      "https://doi.org/10.1182/blood-2013-08-518886",
+      "https://doi.org/10.1182/blood-2014-06-582809",
+      "https://doi.org/10.1182/blood-2015-03-633537",
+      "https://doi.org/10.1182/blood-2016-06-724500",
+      "https://doi.org/10.1182/blood.2021011323",
+      "https://doi.org/10.1182/blood.2022015850",
+      "https://doi.org/10.1182/blood.2022015853",
+      "https://doi.org/10.1182/bloodadvances.2018020495",
+      "https://doi.org/10.1182/bloodadvances.2019000192",
+      "https://doi.org/10.1182/bloodadvances.2020002314",
+      "https://github.com/ncbi",
+      "https://scholar.google.com/scholar_lookup?journal=Blood%20Adv&amp;title=DNA%20methylation%20identifies%20genetically%20and%20prognostically%20distinct%20subtypes%20of%20myelodysplastic%20syndromes&amp;author=B%20Reilly&amp;author=TN%20Tanaka&amp;author=D%20Diep&amp;volume=3&amp;issue=19&amp;publication_year=2019&amp;pages=2845-2858&amp;pmid=31582393&amp;doi=10.1182/bloodadvances.2019000192&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood%20Adv&amp;title=Early%20platelet%20count%20kinetics%20has%20prognostic%20value%20in%20lower%E2%80%90risk%20myelodysplastic%20syndromes&amp;author=R%20Itzykson&amp;author=S%20Crouch&amp;author=E%20Travaglino&amp;volume=2&amp;issue=16&amp;publication_year=2018&amp;pages=2079-2089&amp;pmid=30126931&amp;doi=10.1182/bloodadvances.2018020495&amp;"
+    ],
+    "data_avail": [
+      "Supporting Information S1: Figure 1 ). The procedures followed the statements of Helsinki's Declaration. EUMDS Registry ( NCT00600860 ) was approved by the Institution's Ethics Committees according to national legislation. The French cohort was approved by IRB IdF‐X 2010‐A00033‐36‐2753. Table 1. Clinical and hematologic features of individuals included in the study. Number of patients 543 Age (mean, range) 71.9 (20.9–97.5) Sex (M/F) 305/238 Hemoglobin (g/dL), mean (range) 9.9 (3.8–15.0) MCV (fL), median (range) 99 (58–134) WBC (×10 9 /L), mean (range) 5.2 (0.9–18.8) ANC (×10 9 /L), mean (range) 3.0 (0.0–11.9) AMC (×10 9 /L), mean (range) 0.4 (0.0–4.3) Monocytes (%), mean (range) 8 (0.0–43.5)",
+      "Supporting Information S1: Table 1 ) was performed using a custom 27‐gene panel of single‐molecule‐tagged molecular inversion probes (smMIPs) on NextSeq500 platform and a 55‐gene panel on NovaSeq for IPSS‐M calculation 32 (Illumina). Variants were called with appreci8 using ≥5% VAF, a minimum of 2 mutated reads. 33 DNA methylation profiling and bioinformatics analysis DNA methylation was analyzed using Infinium MethylationEPIC 850 K BeadChip Array (Illumina; Supporting Information). The methylation level at each CpG was estimated as β ‐values using the ratio of intensities between methylated ( β = 1) and unmethylated ( β = 0) alleles. For unsupervised clustering, CpGs were filtered based on ",
+      "Supporting Information S1: Figure 2A ). One hundred forty patients showed an abnormal karyotype with 6% del(5q) (Figure 1A and Supporting Information S1: Figure 2B ). At least one mutation and/or cytogenetic abnormality was found in 86.4%. As expected for LR‐MDS, the spectrum of genetic lesions was biased compared to other unselected MDS populations, SF3B1 being the most frequently mutated gene (34%) while TP53 or RUNX1 being underrepresented (Figure 1A ). 14 , 15 , 33 , 36 Figure 1. Open in a new tab Unsupervised genetic clustering and clinical outcomes of the six clusters of lower risk myelodysplastic syndromes (LR‐MDS) . (A) Frequency of genetic lesions including somatic mutations and chr",
+      "Supporting Information S1: Figure 3A,B ). The six clusters showed a distinct genetic profile (Figure 1B ). Cluster A gathered MDS‐del(5q), those associated with SF3B1 mutation segregating in other clusters. Cluster A comprised cases without proof of clonal hematopoiesis by mutation and cytogenetic analysis. A primary SF3B1 cluster first divided into a cluster B characterized by isolated SF3B1 mutation and a SF3B1 / DNMT3A / TET2 , which then divided into SF3B1 / DNMT3A cluster E and SF3B1 / TET2 cluster F (Supporting Information S1: Figure 4A–D ). We identified a cluster D almost invariably characterized by SRSF2 mutation, mainly associated with TET2 or ASXL1 mutations, and a cluster C enric",
+      "Supporting Information S1: Table 2 ). A thorough analysis of patterns of correlation between mutations and HRQoL in a subgroup of 185 LR‐MDS patients showed no significant effect on the EQ.5D summary scores (Supporting Information S1: Table 3 ). Focusing on EQ.5D components, patterns suggested a relationship between SF3B1 or SRSF2 mutations and mobility and usual actions arguing for divergent effect on HRQoL of these mutations. We analyzed clinical outcomes including overall survival (OS) and risk of disease progression (Supporting Information S1: Figure 5A–C ). The six genetic clusters showed different OS ( p &lt; 0.001) (Figure 1C ). Compared to cluster A, clusters B, and F did not show di"
+    ],
+    "panel_mentions": [
+      "Somatic mutations and DNA methylation identify a subgroup of poor prognosis within lower‐risk myelodysplastic syndromes - PMC Skip to main content An official website of the United States government Here's how you know Here's how you know O",
+      "Somatic mutations and DNA methylation identify a subgroup of poor prognosis within lower‐risk myelodysplastic syndromes David Rombaut David Rombaut 1 Université Paris Cité, Institut Cochin, INSERM U1016, CNRS UMR8104, Assistance Publique‐Hô",
+      "somatic mutations in various genes including epigenetic regulators that may produce convergent DNA methylation patterns driving specific gene expression profiles. The integration of genomic, epigenomic, and transcriptomic profiling has the ",
+      "somatic mutations and DNA methylation in a large and clinically well‐annotated cohort of treatment‐naive patients with LR‐MDS at diagnosis from the EUMDS registry ( ClinicalTrials.gov.NCT00600860 ). Unsupervised clustering analyses identifi",
+      "overall survival ( p &lt; 0.0001). Our study showed that genetic and DNA methylation features of LR‐MDS at early stages may refine risk stratification, therefore offering the frame for a precocious therapeutic intervention. INTRODUCTION Low",
+      "somatic mutations in a high proportion of patients and recognition of genotype–phenotype correlations have paved the way for a molecular classification. 10 , 11 , 12 , 13 , 14 , 15 Genomic profiling can shed light on premalignant conditions",
+      "somatic mutations and DNA methylation in a large cohort of LR‐MDS patients, we aimed to identify clinically and biologically relevant groups. Our study allowed recognizing divergent trajectories at early stages of the disease. MATERIALS AND",
+      "Karyotype (normal/abnormal) 318/140 Open in a new tab Abbreviations: AMC, absolute monocyte count; ANC, absolute neutrophil count; BM, bone marrow; EB1, excess of blasts 5%–9%; IPSS‐R, International Prognostic Scoring System‐Revised; MCV, m"
+    ],
+    "downloaded": [
+      {
+        "file": "HEM3-9-e70073-s001.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s001.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s002.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s002.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s003.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s003.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s004.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s004.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s005.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s005.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s006.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s006.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s007.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s007.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s008.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s008.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s009.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s009.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s010.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s010.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s011.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s011.xlsx"
+      },
+      {
+        "file": "HEM3-9-e70073-s012.docx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/11754767/bin/HEM3-9-e70073-s012.docx"
+      }
+    ]
+  },
+  "pellagatti_2018": {
+    "pmcid": "PMC6172604",
+    "html_len": 308127,
+    "supp_hrefs": [
+      "/articles/instance/6172604/bin/blood843771-suppl1.pdf",
+      "/articles/instance/6172604/bin/blood843771-suppl10.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl2.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl3.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl4.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl5.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl6.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl7.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl8.xlsx",
+      "/articles/instance/6172604/bin/blood843771-suppl9.xlsx",
+      "http://broadinstitute.github.io/picard",
+      "http://www.medscape.org/journal/blood",
+      "https://doi.org/10.1182/blood-2004-12-4649",
+      "https://doi.org/10.1182/blood-2005-07-2957",
+      "https://doi.org/10.1182/blood-2008-08-169474",
+      "https://doi.org/10.1182/blood-2011-09-377275",
+      "https://doi.org/10.1182/blood-2011-09-377994",
+      "https://doi.org/10.1182/blood-2011-12-399774",
+      "https://doi.org/10.1182/blood-2011-12-400994",
+      "https://doi.org/10.1182/blood-2012-05-430876",
+      "https://doi.org/10.1182/blood-2013-08-518886",
+      "https://doi.org/10.1182/blood-2014-04-567057",
+      "https://doi.org/10.1182/blood-2015-11-679167",
+      "https://doi.org/10.1182/blood-2016-07-730556",
+      "https://doi.org/10.1182/blood-2016-10-695981",
+      "https://doi.org/10.1182/blood-2017-01-762393",
+      "https://doi.org/10.1182/blood-2018-04-843771",
+      "https://doi.org/10.1182/blood-2018-07-859942",
+      "https://doi.org/10.1182/blood-2018-08-868943",
+      "https://github.com/ncbi",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Aberrant%20mitochondrial%20iron%20distribution%20and%20maturation%20arrest%20characterize%20early%20erythroid%20precursors%20in%20low-risk%20myelodysplastic%20syndromes&amp;author=R%20Tehranchi&amp;author=R%20Invernizzi&amp;author=A%20Grandien&amp;volume=106&amp;issue=1&amp;publication_year=2005&amp;pages=247-253&amp;pmid=15755901&amp;doi=10.1182/blood-2004-12-4649&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Clinical%20and%20biological%20implications%20of%20driver%20mutations%20in%20myelodysplastic%20syndromes&amp;author=E%20Papaemmanuil&amp;author=M%20Gerstung&amp;author=L%20Malcovati&amp;volume=122&amp;issue=22&amp;publication_year=2013&amp;pages=3616-3627&amp;pmid=24030381&amp;doi=10.1182/blood-2013-08-518886&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Clinical%20significance%20of%20SF3B1%20mutations%20in%20myelodysplastic%20syndromes%20and%20myelodysplastic/myeloproliferative%20neoplasms&amp;author=L%20Malcovati&amp;author=E%20Papaemmanuil&amp;author=DT%20Bowen&amp;volume=118&amp;issue=24&amp;publication_year=2011&amp;pages=6239-6246&amp;pmid=21998214&amp;doi=10.1182/blood-2011-09-377275&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Erythroid%20dysplasia,%20megaloblastic%20anemia,%20and%20impaired%20lymphopoiesis%20arising%20from%20mitochondrial%20dysfunction&amp;author=ML%20Chen&amp;author=TD%20Logan&amp;author=ML%20Hochberg&amp;volume=114&amp;issue=19&amp;publication_year=2009&amp;pages=4045-4053&amp;pmid=19734452&amp;doi=10.1182/blood-2008-08-169474&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Genetic%20alterations%20of%20the%20cohesin%20complex%20genes%20in%20myeloid%20malignancies&amp;author=S%20Thota&amp;author=AD%20Viny&amp;author=H%20Makishima&amp;volume=124&amp;issue=11&amp;publication_year=2014&amp;pages=1790-1798&amp;pmid=25006131&amp;doi=10.1182/blood-2014-04-567057&amp;"
+    ],
+    "data_avail": [],
+    "panel_mentions": [
+      "targeted next-generation sequencing data 8 (supplemental Table 1; supplemental Table 2; supplemental Figure 1A). Granulocytic, monocytic, and erythroid precursors were purified from the BM samples of 11 patients with MDS (7 SF3B1 mut and 4 ",
+      "gene panel 20 (supplemental Table 3; supplemental Figure 1B). The research was approved by the relevant institutional review boards or ethics committees, and all participants gave written informed consent. RNA sequencing and data analysis T",
+      "genes were knocked down individually, using Mission shRNA lentiviral vectors (Sigma-Aldrich). Lentiviruses were produced and used to transduce CD34 + cells from healthy donors, as described previously. 43 Additional method details are descr",
+      "genes were aberrantly spliced distinctly in association with SF3B1 mut, SRSF2 mut, and U2AF1 mut MDS cases, respectively (supplemental Data 3). These aberrantly spliced genes include SEPT2 and DYNLL1 in SF3B1 mut cases, PKFM and METTL17 in ",
+      "Targeted resequencing analysis of 31 genes commonly mutated in myeloid disorders in serial samples from myelodysplastic syndrome patients showing disease progression. Leukemia. 2016;30(1):247-250. [ DOI ] [ PMC free article ] [ PubMed ] [ G",
+      "somatic mutations in U2AF1 reveals commonly altered splicing [published correction appears in PLoS ONE 9(4): e96437]. PLoS One. 2014;9(1):e87361. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ] 74. Sampson ND, Hewitt JE. SF4 and "
+    ],
+    "downloaded": [
+      {
+        "file": "blood843771-suppl10.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl10.xlsx"
+      },
+      {
+        "file": "blood843771-suppl2.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl2.xlsx"
+      },
+      {
+        "file": "blood843771-suppl3.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl3.xlsx"
+      },
+      {
+        "file": "blood843771-suppl4.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl4.xlsx"
+      },
+      {
+        "file": "blood843771-suppl5.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl5.xlsx"
+      },
+      {
+        "file": "blood843771-suppl6.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl6.xlsx"
+      },
+      {
+        "file": "blood843771-suppl7.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl7.xlsx"
+      },
+      {
+        "file": "blood843771-suppl8.xlsx",
+        "bytes": 1816,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl8.xlsx"
+      },
+      {
+        "file": "blood843771-suppl9.xlsx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/6172604/bin/blood843771-suppl9.xlsx"
+      }
+    ]
+  },
+  "cabezon_2021": {
+    "pmcid": "PMC7809812",
+    "html_len": 231453,
+    "supp_hrefs": [
+      "/articles/instance/7809812/bin/13148_2021_1002_MOESM1_ESM.docx",
+      "https://doi.org/10.1182/blood-2005-10-4149",
+      "https://doi.org/10.1182/blood-2008-06-163246",
+      "https://doi.org/10.1182/blood-2009-01-200519",
+      "https://doi.org/10.1182/blood-2009-02-203547",
+      "https://doi.org/10.1182/blood-2013-02-451757",
+      "https://doi.org/10.1182/blood-2013-08-518886",
+      "https://doi.org/10.1182/blood.V76.9.1710.1710",
+      "https://doi.org/10.1182/bloodadvances.2019000192",
+      "https://github.com/ncbi",
+      "https://scholar.google.com/scholar_lookup?journal=Blood%20Adv&amp;title=DNA%20methylation%20identifies%20genetically%20and%20prognostically%20distinct%20subtypes%20of%20myelodysplastic%20syndromes&amp;author=B%20Reilly&amp;author=TN%20Tanaka&amp;author=D%20Diep&amp;author=H%20Yeerna&amp;author=P%20Tamayo&amp;volume=3&amp;issue=19&amp;publication_year=2019&amp;pages=2845-2858&amp;pmid=31582393&amp;doi=10.1182/bloodadvances.2019000192&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood%20Rev&amp;title=The%20fundamental%20role%20of%20epigenetics%20in%20hematopoietic%20malignancies&amp;author=O%20Galm&amp;author=JG%20Herman&amp;author=SB%20Baylin&amp;volume=20&amp;issue=1&amp;publication_year=2006&amp;pages=1-13&amp;pmid=16426940&amp;doi=10.1016/j.blre.2005.01.006&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Aberrant%20DNA%20methylation%20is%20a%20dominant%20mechanism%20in%20MDS%20progression%20to%20AML&amp;author=Y%20Jiang&amp;author=A%20Dunbar&amp;author=LP%20Gondek&amp;author=S%20Mohan&amp;author=M%20Rataul&amp;volume=113&amp;issue=6&amp;publication_year=2009&amp;pages=1315-1325&amp;pmid=18832655&amp;doi=10.1182/blood-2008-06-163246&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=All-trans%20retinoic%20acid%20in%20acute%20promyelocytic%20leukemias.%20II.%20In%20vitro%20studies:%20structure-function%20relationship&amp;author=C%20Chomienne&amp;author=P%20Ballerini&amp;author=N%20Balitrand&amp;author=MT%20Daniel&amp;author=P%20Fenaux&amp;volume=76&amp;issue=9&amp;publication_year=1990&amp;pages=1710-1717&amp;pmid=2224120&amp;doi=10.1182/blood.V76.9.1710.1710&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Clinical%20and%20biological%20implications%20of%20driver%20mutations%20in%20myelodysplastic%20syndromes&amp;author=E%20Papaemmanuil&amp;author=M%20Gerstung&amp;author=L%20Malcovati&amp;author=S%20Tauro&amp;author=G%20Gundem&amp;volume=122&amp;issue=22&amp;publication_year=2013&amp;pages=3616-3627&amp;pmid=24030381&amp;doi=10.1182/blood-2013-08-518886&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Clinical%20application%20and%20proposal%20for%20modification%20of%20the%20International%20Working%20Group%20(IWG)%20response%20criteria%20in%20myelodysplasia&amp;author=BD%20Cheson&amp;author=PL%20Greenberg&amp;author=JM%20Bennett&amp;author=B%20Lowenberg&amp;author=PW%20Wijermans&amp;volume=108&amp;issue=2&amp;publication_year=2006&amp;pages=419-425&amp;pmid=16609072&amp;doi=10.1182/blood-2005-10-4149&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=Early%20epigenetic%20changes%20and%20DNA%20damage%20do%20not%20predict%20clinical%20response%20in%20an%20overlapping%20schedule%20of%205-azacytidine%20and%20entinostat%20in%20patients%20with%20myeloid%20malignancies&amp;author=TE%20Fandy&amp;author=JG%20Herman&amp;author=P%20Kerns&amp;author=A%20Jiemjit&amp;author=EA%20Sugar&amp;volume=114&amp;issue=13&amp;publication_year=2009&amp;pages=2764-2773&amp;pmid=19546476&amp;doi=10.1182/blood-2009-02-203547&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=MDS%20and%20secondary%20AML%20display%20unique%20patterns%20and%20abundance%20of%20aberrant%20DNA%20methylation&amp;author=ME%20Figueroa&amp;author=L%20Skrabanek&amp;author=Y%20Li&amp;author=A%20Jiemjit&amp;author=TE%20Fandy&amp;volume=114&amp;issue=16&amp;publication_year=2009&amp;pages=3448-3458&amp;pmid=19652201&amp;doi=10.1182/blood-2009-01-200519&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Blood&amp;title=The%20myelodysplastic%20syndrome%20as%20a%20prototypical%20epigenetic%20disease&amp;author=JPJ%20Issa&amp;volume=121&amp;issue=19&amp;publication_year=2013&amp;pages=3811-3817&amp;pmid=23660859&amp;doi=10.1182/blood-2013-02-451757&amp;",
+      "https://scholar.google.com/scholar_lookup?journal=Nat%20Clin%20Pract%20Oncol&amp;title=DNA%20methylation%20and%20gene%20silencing%20in%20cancer&amp;author=SB%20Baylin&amp;volume=2&amp;issue=Suppl1&amp;publication_year=2005&amp;pages=S4-11&amp;pmid=16341240&amp;doi=10.1038/ncponc0354&amp;",
+      "https://support.nlm.nih.gov/",
+      "table/Tab1/"
+    ],
+    "data_avail": [
+      "Additional file 1 : Table 1. In two patients follow-up samples were available, but a sample at diagnosis was lacking. Approximately half of all the patients received AZA treatment, while the other half underwent intensive chemotherapy followed or not by ASCT. Treatment response to AZA was assessed following the criteria defined by the 2006 IWG for MDS patients [ 38 ]. Based on these criteria, our study included 21 responders and 16 non responders to AZA treatment. The median follow-up of the patients was 12 months, ranging from 0 to 72 months. Additional file 1 : Table 2 summarizes the number of patients according to the response to all treatments. The median (OS) of the whole series (75 pat",
+      "Additional file 1 : Figure 1). No significant differences in survival were seen between patients who received AZA and those who received other treatment. Global genome-wide methylation analysis of bone marrow distinguishes healthy controls from the heterogeneous group of high risk MDS and sAML patients Bone marrow aspirates were routinely collected during the MDS and sAML diagnostic process. Here, we analyzed global genome-wide methylation profile from 156 samples from patients and ten hematopoietic stem cell donors as healthy controls. Given that the controls were related donors their median aged (50 years; range 28–63 years) were younger than patients age (median: 66 years; range 32–83 yea",
+      "Additional file 1 : Figure 2). Taken together, these results further substantiate previous studies showing that DNA methylation profiles are altered in high-risk MDS and sAML samples. A methylation signature at diagnosis predicts AZA response Taking into account the partial response of patients to AZA, response-predicting biomarkers are urgently needed. In order to identify a potential biomarker, we focused on the 37 patients treated with AZA in our cohort from whom a sample was available at diagnosis. Of these patients, 21 favorably responded to the treatment, and 16 were resistant and did not respond. Comparing the two groups, we identified a methylation signature, defined by 200 probes th",
+      "Additional file 1 : Figure 3). Fig. 3. Open in a new tab Methylation profile of 200 probes at diagnosis predict overall survival in AZA treated patients. Heatmap showing the hierarchical clusterization of the 200 probes obtained with combined rank analysis that are differentially methylated between longer and shorter survivals in bone marrow samples at diagnosis. Selected genes associated with differentially methylated CpGs are indicated In conclusion, the methylation state of specific CpG sites at diagnosis allows identifying those patients with longer survival. Global methylation studies in follow-up samples did not allow predicting which patients would relapse or progress Using the follow",
+      "Additional file 1 : Table 1). All samples were collected as part of the SMD-09 protocol from the CETLAM Group, a prospective multicenter study. The study was approved by the Institut Català d’Oncologia - Hospital Germans Trias i Pujol Ethics Committee and the Scientific Committee of the CETLAM group. Informed consent was obtained from each patient in accordance with the Declaration of Helsinki. Ten healthy hematopoietic stem cell related donors were also included as normal controls for DNA methylation profiles. In this protocol patients were classified according to age and comorbidities to determine whether or not they were candidates for intensive treatment. Patients fit for intensive treat"
+    ],
+    "panel_mentions": [
+      "overall survival. We performed global methylation analysis of 75 patients with high-risk MDS and secondary AML who were included in CETLAM SMD-09 protocol, in which patients received HMA or intensive treatment according to age, comorbiditie",
+      "cytogenetic groups, treatment response or patient outcome. However, after a supervised analysis we found a methylation signature defined by 200 probes, which allowed differentiating between patients responding and non-responding to azacitid",
+      "overall survival compared with conventional care regimens and thus, it is recommended as first-line treatment for most patients with higher-risk MDS which are not eligible for allogeneic stem cell transplantation [ 14 , 31 ]. Half of the pa",
+      "overall survival (OS). Results Patient and sample characteristics This study included a total of 75 patients with high risk MDS or sAML. The main clinical and hematological characteristics of these patients at diagnosis are described in Tab",
+      "Cytogenetic Normal karyotype 28 Abnormal karyotype 45 Uninformative CC 2 Cytogenetic category (IPSS-R) Very good 1 Good 30 Intermediate 20 Poor 6 Very poor 16 Uninformative CC 2 IPSS risk group (only MDS patients: 49) Intermediate-1 6 Inter",
+      "IPSS-R risk group (only MDS patients: 49) Low 1 Intermediate 9 High 16 Very high 21 No data 2 Treatment AZA 38 Other treatment (ICE plus AZA and/or ASCT) 37 Open in a new tab PB peripheral blood, BM bone marrow, Uninformative CC cases with ",
+      "IPSS-R Revised IPSS, WHO World Health Organization, AZA azacitidine, ICE idarubicin, cytarabine and etoposide, ASCT allogeneic stem cell transplantation We analyzed 156 bone marrow aspirates that were collected at diagnosis and during follo",
+      "cytogenetic group or treatment response at this global level of analysis (data not shown). Fig. 1. Open in a new tab DNA methylation profiles distinguish patients and healthy controls. a Principal component analysis shows a separation betwe"
+    ],
+    "downloaded": [
+      {
+        "file": "13148_2021_1002_MOESM1_ESM.docx",
+        "bytes": 1817,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7809812/bin/13148_2021_1002_MOESM1_ESM.docx"
+      }
+    ]
+  }
+}

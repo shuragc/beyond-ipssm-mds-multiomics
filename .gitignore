@@ -1,0 +1,24 @@
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+
+# OS & temporary files
+desktop.ini
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Python / R caches
+__pycache__/
+*.pyc
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+
+# Third-party raw archives (reproducible via scripts/01_fetch_* through scripts/11c_*)
+data/raw/

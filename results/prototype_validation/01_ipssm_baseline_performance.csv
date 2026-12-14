@@ -1,0 +1,13 @@
+"cohort","subset","endpoint","n","events","C_mean","SE","C_best","C_worst","tAUC_2y","tAUC_3y"
+"Shiozawa_BMMNC94","All (n=94)","LFS",85,18,0.8287,0.0623,0.7713,0.8161,0.8863,0.8532
+"Shiozawa_BMMNC94","Non-overlap (n=87)","LFS",78,16,0.8316,0.0644,0.7677,0.8199,0.8854,0.8664
+"Shiozawa_BMMNC94","Pure MDS (n=73)","LFS",69,14,0.7559,0.0861,0.6785,0.7454,0.8172,0.8272
+"Shiozawa_BMMNC94","Pure MDS Non-overlap (n=68)","LFS",64,13,0.7493,0.0876,0.6627,0.7373,0.8166,0.8106
+"Shiozawa_BMMNC94","Non-overlap (n=87)","OS",83,20,0.8534,0.0562,0.8116,0.8382,0.9147,0.8787
+"Shiozawa_BMMNC94","Pure MDS Non-overlap (n=68)","OS",65,13,0.7469,0.0886,0.6698,0.7315,NA,0.8061
+"Gerstung_All124","All sequenced (n=124)","OS",119,41,0.6851,0.0465,0.7049,0.6562,0.7376,0.7455
+"Gerstung_All124","Pure MDS Non-overlap","OS",102,32,0.7051,0.0511,0.7256,0.6661,0.8019,0.8276
+"Gerstung_CD34_91","All w/ expr (n=91)","OS",86,28,0.7086,0.0571,0.7233,0.6807,0.7698,0.7872
+"Gerstung_CD34_91","Non-overlap (n=87)","OS",82,27,0.7257,0.0578,0.7436,0.6905,0.8098,0.8194
+"Gerstung_CD34_91","Pure MDS Non-overlap (n=81)","OS",77,25,0.6952,0.0626,0.7146,0.6675,0.7844,0.8012
+"Gerstung_CD34_91","Pure MDS Non-overlap (n=81)","LFS",76,29,0.7029,0.0539,0.7259,0.647,0.7691,0.8116
