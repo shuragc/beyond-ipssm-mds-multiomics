@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or dataset, please cite it as below."
 title: "Beyond IPSS-M: Multi-Cohort Transcriptomic and Multi-Omic Incremental Risk Stratification in Myelodysplastic Neoplasms (MDS)"
 version: "v1.0.0"
+doi: "10.5281/zenodo.25173254"
 date-released: 2026-12-14
 license: MIT
 repository-code: "https://github.com/shuragc/beyond-ipssm-mds-multiomics"

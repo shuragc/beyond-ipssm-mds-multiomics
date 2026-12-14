@@ -1,5 +1,7 @@
 # Beyond IPSS-M: Multi-Cohort Transcriptomic and Multi-Omic Incremental Risk Stratification in Myelodysplastic Neoplasms (MDS)
 
+[![DOI](https://zenodo.org/badge/doi/10.5281%2Fzenodo.25173254.svg)](https://doi.org/10.5281/zenodo.25173254)
+
 Reproducible Python and R pipeline, 41-variable official IPSS-M field completeness audit, cross-cohort overlap deduplication, and out-of-fold cross-validated transcriptomic incremental risk stratification prototype for Myelodysplastic Neoplasms (MDS).
 
 面向骨髓增生异常综合征（MDS）下一代多组学/多模态危险分层研究的数据核查、官方 IPSS-M 基准复现与转录组增量验证工作区。
@@ -13,7 +15,8 @@ Reproducible Python and R pipeline, 41-variable official IPSS-M field completene
 - **Corresponding Author:** Chao Guo ([guochao@cjfh.org.cn](mailto:guochao@cjfh.org.cn))
 - **Funding:** Not applicable.
 - **Statement on Conflict of Interest:** No conflict of interest was reported.
-- **Code Repository:** https://github.com/shuragc/beyond-ipssm-mds-multiomics
+- **Code Repository:** https://github.com/shuragc/beyond-ipssm-mds-multiomics (Release `v1.0.0`: https://github.com/shuragc/beyond-ipssm-mds-multiomics/releases/tag/v1.0.0)
+- **Zenodo Archive DOI (`v1.0.0`):** [10.5281/zenodo.25173254](https://doi.org/10.5281/zenodo.25173254) (Record: https://zenodo.org/record/25173254; Concept DOI: [10.5281/zenodo.25173253](https://doi.org/10.5281/zenodo.25173253))
 - **Submission Statements:** See [`docs/SUBMISSION_METADATA.md`](docs/SUBMISSION_METADATA.md)
 
 ---
