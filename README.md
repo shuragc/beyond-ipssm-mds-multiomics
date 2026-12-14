@@ -27,6 +27,9 @@ Reproducible Python and R pipeline, 41-variable official IPSS-M field completene
   - `01`–`04`: Public cohort retrieval (`papaemmelab/ipssm`, `papaemmelab/IPSSMstudy`, NCBI GEO `GSE58831`/`GSE19429`/`GSE114922`/`GSE220518`/`GSE256394`/`GSE256396`/`GSE152710`, `gerstung-lab/MDS-expression`, `Karimi-Lab/MDS_MOFA`, Europe PMC supplements) and 41-variable official IPSS-M completeness & fingerprint overlap audit.
   - `05`–`10`: Official IPSS-M calculation (`r = 0.9998`, MAE = `0.0008` on `IPSSMstudy`), prespecified transcriptomic feature extraction, out-of-fold (OOF) nested cross-validation, missing-gene sensitivity analysis, and publication-grade figures.
   - `11a`–`13`: Phase B third-cohort validation (`TRIAGE-MDS GSE220518`, n=169 LR-MDS BMMNC RNA-seq) and `GSE114922` (n=82 MDS + 8 controls CD34⁺ RNA-seq) preprocessing.
+  - `14a`–`17`: Route 1 publication synthesis — published epigenetic clock CpG export (`epiTOC`/`epiTOC2`/`HypoClock`/`epiCMIT`/`RepliTali`) & `GSE256394` streaming script, DerSimonian-Laird random-effects meta-analysis, event-weighted Stouffer synthesis, OOF Decision Curve Analysis (DCA), 57,773-gene compartment misannotation proof (`GSE220518` vs `GSE114922`), 4th-cohort strictly non-overlapping survival replication (`GSE19429 \ GSE58831`, n=61), and 5 multi-panel 300 DPI publication figures (PNG + PDF).
+- `results/route1_synthesis/`: Random-effects meta-analysis tables, Stouffer synthesis, OOF DCA/Brier tables, 57,773-gene compartment proof, 4th-cohort replication, and 5 publication-grade 300 DPI figures (`results/route1_synthesis/figures/`).
+- `manuscript/`: Complete Route 1 submission package (`01_Manuscript_BiB_Beyond_IPSSM.md` for *Briefings in Bioinformatics*, `02_BriefReport_HemaSphere_BloodAdvances.md` for *HemaSphere* / *Blood Advances*, and `03_Cover_Letter_and_TRIPOD_AI_Checklist.md`).
 - `data/metadata/`: Structured fetch logs and PMC supplementary table catalogs (JSON).
 - `data/processed/`: Audited intermediate CSV tables, official IPSS-M inputs/scores, and harmonized multi-modal modeling matrices. *(Note: Third-party raw archives under `data/raw/` are excluded via `.gitignore` and reproduced automatically by running `scripts/01`–`11c`.)*
 - `results/`: Quantitative audit matrices (`ipssm_field_audit_matrix.csv`, `ipssm_audit_detailed.json`), prototype validation results & figures (`results/prototype_validation/`), and `GSE220518` validation outputs (`results/triage_gse220518_validation/`).
@@ -65,6 +68,11 @@ python -u scripts/11c_stream_gse114922_tpm_and_extract_gse220518.py
 Rscript scripts/12_validate_triage_gse220518.R
 Rscript scripts/12b_fair_baseline_gse220518.R
 Rscript scripts/13_prep_gse114922_and_ingest_pmc.R
+
+# Route 1 Publication Synthesis: Meta-analysis, OOF DCA, 4-Trap Audit & 300 DPI Figures
+Rscript scripts/15_meta_analysis_and_dca.R
+Rscript scripts/16_route1_deep_audit_and_replication.R
+Rscript scripts/17_generate_publication_figures.R
 ```
 
 ---

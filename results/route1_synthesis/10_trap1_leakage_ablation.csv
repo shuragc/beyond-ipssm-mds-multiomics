@@ -1,0 +1,10 @@
+"cohort","subset","endpoint","feature","n","events","C_IPSSM","C_new_app","dC_app","adj_HR","LRT_p"
+"Shiozawa_BMMNC","Naive All (w/ IPSSM overlap + non-MDS)","LFS","DOM_Mature_Myeloid",85,18,0.8287,0.8364,0.0077,0.686,0.103
+"Shiozawa_BMMNC","Non-Overlapping (excl. IPSSMstudy)","LFS","DOM_Mature_Myeloid",78,16,0.8316,0.8468,0.0152,0.62,0.0483
+"Shiozawa_BMMNC","Pure MDS Non-Overlapping","LFS","DOM_Mature_Myeloid",64,13,0.7493,0.7612,0.0119,0.711,0.229
+"Shiozawa_BMMNC","Naive All (w/ IPSSM overlap + non-MDS)","OS","TE_LTR_log2",90,22,0.8454,0.8793,0.0339,1.692,0.0238
+"Shiozawa_BMMNC","Non-Overlapping (excl. IPSSMstudy)","OS","TE_LTR_log2",83,20,0.8534,0.8824,0.0291,1.784,0.0219
+"Shiozawa_BMMNC","Pure MDS Non-Overlapping","OS","TE_LTR_log2",65,13,0.7469,0.821,0.0741,1.897,0.0286
+"Gerstung_CD34","Naive All (w/ IPSSM overlap + non-MDS)","LFS","SIG_EMK_Erythroid_Mega",85,32,0.7027,0.7215,0.0188,0.816,0.278
+"Gerstung_CD34","Non-Overlapping (excl. IPSSMstudy)","LFS","SIG_EMK_Erythroid_Mega",81,31,0.716,0.7484,0.0324,0.708,0.0604
+"Gerstung_CD34","Pure MDS Non-Overlapping","LFS","SIG_EMK_Erythroid_Mega",76,29,0.7029,0.7416,0.0387,0.696,0.0487

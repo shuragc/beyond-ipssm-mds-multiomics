@@ -1,0 +1,5 @@
+"cohort_model","mean_NB_base_10_35","mean_NB_new_10_35","mean_delta_NB_10_35","pct_thresholds_improved","Brier_base","Brier_new","delta_Brier"
+"Gerstung CD34+ (LFS, 3y): IPSS-M + EMK",0.2733,0.2624,-0.0109,40,0.1922,0.2063,0.0141
+"Shiozawa BMMNC (LFS, 3y): IPSS-M + Mature_Myeloid",0.1119,0.1333,0.0214,100,0.0982,0.0891,-0.0091
+"Shiozawa BMMNC (OS, 3y): IPSS-M + TE_LTR",0.1342,0.1194,-0.0148,10,0.1069,0.0972,-0.0097
+"TRIAGE-MDS GSE220518 (MDSp): Fair Base + IMP_Stem",0.0389,0.0417,0.0028,70,0.1387,0.1336,-0.0051

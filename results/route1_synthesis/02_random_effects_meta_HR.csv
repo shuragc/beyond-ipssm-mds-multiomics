@@ -1,0 +1,7 @@
+"analysis","endpoint","studies","total_n","total_events","pooled_HR","ci_lo","ci_hi","z","p_meta","Q","Q_p","I2_pct"
+"Pillar 1A: Differentiation Maturity (Mature/EMK)","LFS (IPSS-M adj HR)","Shiozawa_BMMNC + Gerstung_CD34",154,45,0.669,0.504,0.887,-2.789,0.00528,0.144,0.705,0
+"Pillar 1A: Differentiation Maturity (Mature/EMK)","OS (IPSS-M adj HR)","Shiozawa_BMMNC + Gerstung_CD34",165,47,0.737,0.551,0.986,-2.056,0.03974,0.006,0.936,0
+"Pillar 1B: Immature Progenitor Shift (IMP-EMK / Stem-Myeloid)","LFS (IPSS-M adj HR)","Shiozawa_BMMNC + Gerstung_CD34",154,45,1.585,1.119,2.247,2.59,0.009596,0.053,0.819,0
+"Pillar 1B: Immature Progenitor Shift (IMP-EMK / Stem-Myeloid)","OS (IPSS-M adj HR)","Shiozawa_BMMNC + Gerstung_CD34",165,47,1.373,0.983,1.919,1.858,0.06311,0.005,0.945,0
+"Negative Control: Generalized Aging/Inflammaging PC1","LFS (IPSS-M adj HR)","Shiozawa_BMMNC + Gerstung_CD34",154,45,0.821,0.547,1.233,-0.95,0.342,0.015,0.902,0
+"Negative Control: Generalized Aging/Inflammaging PC1","OS (IPSS-M adj HR)","Shiozawa_BMMNC + Gerstung_CD34",165,47,1.019,0.702,1.479,0.1,0.9204,0.187,0.666,0

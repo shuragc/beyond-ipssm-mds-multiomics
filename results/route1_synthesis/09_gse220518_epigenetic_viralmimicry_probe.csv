@@ -1,0 +1,4 @@
+"signature","n_genes","uni_OR","uni_p","adj_10Mut_OR","adj_10Mut_LRT_p"
+"SIG_HUSH_TE_Silencing",11,1.203,0.45,1.154,0.477
+"SIG_PRC2_Core_Complex",10,1.144,0.512,1.302,0.291
+"SIG_ViralMimicry_dsRNA",18,0.67,0.0817,0.714,0.199

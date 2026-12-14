@@ -1,0 +1,6 @@
+"axis","total_n","total_events","k","studies","Z_stouffer","p_stouffer"
+"Pillar 1B: Immature Stem/IMP (3 Cohorts: LFS+LFS+MDSp[10Mut])",323,75,3,"Shiozawa_LFS + Gerstung_LFS + TRIAGE_MDSp_10Mut",3.001,0.002691
+"Pillar 1B: Immature Stem/IMP (3 Cohorts: LFS+LFS+MDSp[RAEB1])",323,75,3,"Shiozawa_LFS + Gerstung_LFS + TRIAGE_MDSp_RAEB1",3.07,0.002143
+"Pillar 2: BMMNC Effector T-cell TIS (2 BMMNC Cohorts: LFS+MDSp[10Mut])",247,46,2,"Shiozawa_BMMNC_LFS + TRIAGE_BMMNC_10Mut",-1.628,0.1035
+"Pillar 2: BMMNC Effector T-cell TIS (2 BMMNC Cohorts: OS+MDSp[RAEB1])",252,50,2,"Shiozawa_BMMNC_OS + TRIAGE_BMMNC_RAEB1",-2.021,0.04326
+"Negative Control: AML LSC17 Fixed (2 Cohorts: LFS+MDSp[10Mut])",245,59,2,"Gerstung_LFS + TRIAGE_MDSp_10Mut",0.612,0.5402

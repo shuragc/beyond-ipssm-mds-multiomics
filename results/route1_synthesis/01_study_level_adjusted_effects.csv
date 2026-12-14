@@ -1,0 +1,22 @@
+"pillar","endpoint_type","cohort","feature","n","events","beta","se","effect","ci_lo","ci_hi","z","p"
+"Pillar1_Maturity_Protective","LFS (HR)","Shiozawa_BMMNC_NonOv","DOM_Mature_Myeloid",78,16,-0.4775,0.2444,0.62,0.384,1.002,-1.953,0.05078
+"Pillar1_Maturity_Protective","LFS (HR)","Gerstung_CD34_PureNonOv","SIG_EMK_Erythroid_Mega",76,29,-0.3627,0.1789,0.696,0.49,0.988,-2.027,0.04265
+"Pillar1_Maturity_Protective","OS (HR)","Shiozawa_BMMNC_NonOv","DOM_Mature_Myeloid",83,20,-0.2908,0.2318,0.748,0.475,1.178,-1.254,0.2097
+"Pillar1_Maturity_Protective","OS (HR)","Gerstung_CD34_NonOv","SIG_EMK_Erythroid_Mega",82,27,-0.3151,0.1931,0.73,0.5,1.065,-1.632,0.1028
+"Pillar1_Immature_Adverse","LFS (HR)","Shiozawa_BMMNC_NonOv","DOM_Stem_minus_Myeloid",78,16,0.5095,0.2769,1.664,0.967,2.864,1.84,0.06583
+"Pillar1_Immature_Adverse","LFS (HR)","Gerstung_CD34_PureNonOv","SIG_IMP_minus_EMK",76,29,0.4266,0.2322,1.532,0.972,2.415,1.838,0.06612
+"Pillar1_Immature_Adverse","OS (HR)","Shiozawa_BMMNC_NonOv","DOM_Stem_minus_Myeloid",83,20,0.3049,0.2457,1.356,0.838,2.196,1.241,0.2147
+"Pillar1_Immature_Adverse","OS (HR)","Gerstung_CD34_NonOv","SIG_IMP_minus_EMK",82,27,0.3285,0.2371,1.389,0.873,2.211,1.385,0.1659
+"Pillar1_Immature_Adverse","MDSp (OR, adj 10Mut)","TRIAGE_GSE220518_BMMNC","SIG_IMP_Immature_Stem",169,30,0.5125,0.3214,1.669,0.889,3.134,1.595,0.1108
+"Pillar1_Immature_Adverse","MDSp (OR, adj RAEB1)","TRIAGE_GSE220518_BMMNC","SIG_IMP_Immature_Stem",169,30,0.4673,0.2743,1.596,0.932,2.732,1.703,0.08849
+"Pillar2_Tcell_BMMNC","LFS (HR)","Shiozawa_BMMNC_NonOv","DOM_Tcell_Effector_TIS",78,16,-0.2177,0.2983,0.804,0.448,1.444,-0.73,0.4657
+"Pillar2_Tcell_BMMNC","OS (HR)","Shiozawa_BMMNC_NonOv","DOM_Tcell_Effector_TIS",83,20,-0.1477,0.2638,0.863,0.514,1.447,-0.56,0.5756
+"Pillar2_Tcell_BMMNC","MDSp (OR, adj 10Mut)","TRIAGE_GSE220518_BMMNC","SIG_Tcell_Effector_TIS",169,30,-0.3786,0.2552,0.685,0.415,1.129,-1.483,0.138
+"Pillar2_Tcell_BMMNC","MDSp (OR, adj RAEB1)","TRIAGE_GSE220518_BMMNC","SIG_Tcell_Effector_TIS",169,30,-0.4944,0.2297,0.61,0.389,0.957,-2.152,0.03138
+"NegCtrl_AML_LSC17","LFS (HR)","Gerstung_CD34_PureNonOv","SIG_LSC17_fixed",76,29,0.1213,0.2181,1.129,0.736,1.731,0.556,0.5782
+"NegCtrl_AML_LSC17","OS (HR)","Gerstung_CD34_NonOv","SIG_LSC17_fixed",82,27,-0.1019,0.2306,0.903,0.575,1.419,-0.442,0.6585
+"NegCtrl_AML_LSC17","MDSp (OR, adj 10Mut)","TRIAGE_GSE220518_BMMNC","SIG_LSC17_fixed",169,30,0.0736,0.2359,1.076,0.678,1.709,0.312,0.7549
+"NegCtrl_Aging_Inflam","LFS (HR)","Shiozawa_BMMNC_NonOv","DOM_Aging_Inflam_PC1",78,16,-0.2375,0.3908,0.789,0.367,1.696,-0.608,0.5433
+"NegCtrl_Aging_Inflam","LFS (HR)","Gerstung_CD34_PureNonOv","DOM_Karimi_Aging_PC1",76,29,-0.1809,0.2443,0.834,0.517,1.347,-0.741,0.4589
+"NegCtrl_Aging_Inflam","OS (HR)","Shiozawa_BMMNC_NonOv","DOM_Aging_Inflam_PC1",83,20,0.1292,0.318,1.138,0.61,2.122,0.406,0.6846
+"NegCtrl_Aging_Inflam","OS (HR)","Gerstung_CD34_NonOv","DOM_Karimi_Aging_PC1",82,27,-0.0422,0.2369,0.959,0.603,1.525,-0.178,0.8587
