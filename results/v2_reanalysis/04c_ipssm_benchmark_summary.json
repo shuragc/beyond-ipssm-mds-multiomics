@@ -1,0 +1,9 @@
+{
+  "n_eval": 2701,
+  "mae": 0.000774,
+  "max_abs_diff": 1.7,
+  "n_diff_gt_0.05": 3,
+  "pct_within_0.05": 99.89,
+  "cat_agree_n": 2700,
+  "cat_agree_pct": 99.96
+}

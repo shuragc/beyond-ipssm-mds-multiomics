@@ -1,0 +1,83 @@
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+
+# OS & temporary files
+desktop.ini
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Python / R caches & local environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.Rhistory
+.RData
+.Rproj.user/
+
+# ==============================================================================
+# D4 A+ DATA GOVERNANCE BOUNDARY (STRICT WHITELIST PROTECTION)
+# Never track raw third-party archives, patient-level matrices, cross-linked IDs,
+# unpublished manuscripts, submission packages, or internal project working logs.
+# ==============================================================================
+data/
+results/ipssm_audit_detailed.json
+results/prototype_validation/
+results/route1_synthesis/
+results/triage_gse220518_validation/
+results/v2_reanalysis/clean_inputs/
+results/v2_reanalysis/supp_figures/
+results/v2_reanalysis/01_oxford_survival_conflict_audit.csv
+results/v2_reanalysis/03_gse114922_overlap_audit.csv
+results/v2_reanalysis/09b_compartment_sample_scores_v2.csv
+results/v2_reanalysis/15_shared_outer_folds.csv
+
+# Internal working logs, legacy drafts, & submission packages
+01_data_access_application/
+HANDOVER_ANTIGRAVITY.md
+ROUNDTABLE_*.md
+manuscript/
+manuscript.md
+submission_packages/
+submission_package_*/
+docs/EGA_EGAD00001003891_DAC_application.md
+docs/EUMDS_TRIAGE_MDS_data_request_letter.md
+docs/SUBMISSION_METADATA.md
+docs/dataset_ipssm_audit_report.md
+docs/phase_b_expansion_summary.md
+docs/prototype_validation_report.md
+
+# Legacy v1 scripts (retained locally; superseded by v2/R3 scripts/25-31)
+scripts/01_*.py
+scripts/02_*.py
+scripts/03*.py
+scripts/04*.py
+scripts/04*.R
+scripts/05_*.py
+scripts/06_*.py
+scripts/07_*.R
+scripts/08_*.R
+scripts/09_*.R
+scripts/10_*.R
+scripts/11*.py
+scripts/12*.R
+scripts/13_*.R
+scripts/14*.R
+scripts/14*.py
+scripts/15_*.R
+scripts/16_*.R
+scripts/17_*.R
+scripts/18_*.R
+scripts/19_*.py
+scripts/20_*.py
+scripts/21_*.R
+scripts/22_*.py
+scripts/23_*.py
+scripts/24_*.py
+scripts/inspect_rda.R

@@ -1,0 +1,4 @@
+"cohort_endpoint","reference_axis","n_genes_matched","B_random_sets","eval_repeats_folds","obs_wf_delta","null_wf_mean","null_wf_p95","null_wf_max","emp_p_mc_obs_vs_random_wf","null_pct_nominal_LRT_p05"
+"Gerstung_PureNonOv_LFS","SIG_EMK_Erythroid_Mega",19,200,"5x5_identical",0.0145,-0.0123,0.0341,0.0861,0.1493,16
+"TRIAGE_PureMDS_166","SIG_IMP_Immature_Stem",22,200,"5x5_identical",0.0139,-0.022,0.0097,0.0526,0.0448,7
+"TRIAGE_PureMDS_166","SIG_Tcell_Effector_TIS",16,200,"5x5_identical",-0.0185,-0.0223,0.0176,0.0671,0.3682,7.5

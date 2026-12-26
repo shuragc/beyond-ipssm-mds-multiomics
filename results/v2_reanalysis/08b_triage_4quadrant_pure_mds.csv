@@ -1,0 +1,5 @@
+"quadrant","n","mdsp_events","mdsp_pct","ci_lo_pct","ci_hi_pct","raeb1_n","fisher_Q4_vs_Q1_OR","fisher_Q4_vs_Q1_p","interaction_cont_p","interaction_bin_p"
+"Q1_LowIMP_HighTIS",49,4,8.2,2.6,20.5,6,4.007,0.03067,0.00455,0.718
+"Q2_HighIMP_HighTIS",34,8,23.5,11.4,41.6,8,4.007,0.03067,0.00455,0.718
+"Q3_LowIMP_LowTIS",34,5,14.7,5.5,31.8,9,4.007,0.03067,0.00455,0.718
+"Q4_HighIMP_LowTIS",49,13,26.5,15.4,41.3,12,4.007,0.03067,0.00455,0.718

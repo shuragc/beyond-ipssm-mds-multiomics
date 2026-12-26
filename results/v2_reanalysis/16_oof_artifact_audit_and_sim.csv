@@ -1,0 +1,2 @@
+"cohort","model","n","events","n_raeb1_pos","ev_raeb1_pos","fixed_empirical_AUC","saved_20x5_within_fold_mean_AUC","saved_20x5_rep_pooled_mean_AUC","saved_20x5_pooled_avg_OOF_AUC","sim500_within_fold_mean","sim500_pooled_avg_mean","sim500_pooled_avg_median","sim500_pooled_avg_p025","sim500_pooled_avg_p975","bias_pooled_minus_empirical"
+"TRIAGE_PureMDS_166","RAEB1_Binary_Only",166,30,35,12,0.6154,0.6155,0.5636,0.4147,0.6154,0.4111,0.4104,0.3842,0.442,-0.2007

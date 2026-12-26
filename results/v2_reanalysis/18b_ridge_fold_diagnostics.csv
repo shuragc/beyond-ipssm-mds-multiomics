@@ -1,0 +1,6 @@
+cohort_endpoint,model,n,events,n_predictors,feature_set_hash,n_outer_folds,n_glmnet_fail,fold_train_events_min,fold_train_events_med,lambda_min_median,wf_dC_mean,wf_dC_q25,wf_dC_median,wf_dC_q75,wf_dC_IQR,wf_pct_rep_pos,pool_dC_avg
+Shiozawa_PureNonOv_LFS,Nested_Ridge_65Tx,64,13,65,ALL_65_SHIOZAWA_TRANSCRIPTOME_SCORES,100,0,10,10,92.7,-0.0171,-0.0314,-0.0155,0.0,0.0314,0.0,-0.0239
+Shiozawa_PureNonOv_OS,Nested_Ridge_65Tx,65,13,65,ALL_65_SHIOZAWA_TRANSCRIPTOME_SCORES,100,0,10,10,115.0,-0.0182,-0.0338,-0.0168,0.0,0.0338,5.0,0.0031
+Gerstung_PureNonOv_LFS,Nested_Ridge_11Sig,74,29,11,SIG_EMK_Erythroid_Mega;SIG_IMP_Immature_Stem;SIG_Myeloid_GMP;SIG_Proliferation_CellCycle;SIG_IFN_AntigenPres;SIG_Inflam_NFkB_SASP;SIG_Immune_Checkpoint_Exhaust;SIG_Hypoxia_Glycolysis;SIG_OxPhos_Mito;SIG_DNA_Damage_TP53;SIG_LSC17_fixed,100,0,23,23,137.0,-0.0009,-0.0058,-0.0014,0.0058,0.0116,35.0,-0.0011
+Gerstung_PureNonOv_OS,Nested_Ridge_11Sig,75,25,11,SIG_EMK_Erythroid_Mega;SIG_IMP_Immature_Stem;SIG_Myeloid_GMP;SIG_Proliferation_CellCycle;SIG_IFN_AntigenPres;SIG_Inflam_NFkB_SASP;SIG_Immune_Checkpoint_Exhaust;SIG_Hypoxia_Glycolysis;SIG_OxPhos_Mito;SIG_DNA_Damage_TP53;SIG_LSC17_fixed,100,0,20,20,109.0,-0.0101,-0.0143,-0.007,0.0,0.0143,5.0,-0.0095
+TRIAGE_PureMDS_166,Base_RAEB1_plus_10Mut_Ridge,166,30,11,is_RAEB1+10Mut,100,0,24,24,0.195,0.0,0.0,0.0,0.0,0.0,,0.0

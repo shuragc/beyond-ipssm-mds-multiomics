@@ -1,0 +1,4 @@
+cohort,rule_spec,evaluable_queries,matched_ge1,matched_unique_1to1,matched_multi_1toM,ref_collision_Mto1,matched_5gene_WT,matched_ge1_mut,neg_ctrl_collision_n,neg_ctrl_collision_pct,notes
+Shiozawa_BMMNC94,"Exact SEX; AGE<=1y; HB<=0.15; PLT<=1; BM_BLAST<=0.5%; 5 genes=SF3B1,SRSF2,ASXL1,TET2,TP53 (complete-case)",91,7,7,0,0,3,4,0,0.0,Sex-flip negative control; prefixes=E-H-1001;E-H-1002;E-H-1003
+Gerstung_124_Sequenced,"Exact SEX; AGE<=1y; HB<=0.15; PLT<=1; BM_BLAST<=0.5%; 5 genes=SF3B1,SRSF2,ASXL1,TET2,TP53 (complete-case)",106,9,9,0,0,4,5,1,0.94,Sex-flip negative control; prefixes=E-H-1167
+IPSSMstudy_CrossPrefix_Collision_Null,"Exact SEX; AGE<=1y; HB<=0.15; PLT<=1; BM_BLAST<=0.5%; 5 genes=SF3B1,SRSF2,ASXL1,TET2,TP53 (complete-case); across distinct ID[:7] prefixes",2808,2,2,0,0,2,0,2,0.071,Empirical cross-prefix collision: 5WT=0.248% (2/806); >=1Mut=0.000% (0/2002)

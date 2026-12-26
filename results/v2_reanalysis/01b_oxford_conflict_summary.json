@@ -1,0 +1,12 @@
+{
+  "both_valid": 84,
+  "exact_match_1d": 23,
+  "karimi_matches_gse114922_exact": 48,
+  "both_dead": 21,
+  "neg_aml_days": 1,
+  "time_diff_gt_0.01y": 60,
+  "both_dead_diff_gt30d": 8,
+  "status_conflict": 14,
+  "gerst0_karimi1": 7,
+  "gerst1_karimi0": 7
+}

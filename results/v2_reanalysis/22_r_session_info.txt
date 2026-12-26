@@ -1,0 +1,28 @@
+R version 4.6.2 (2026-10-29 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=Chinese (Simplified)_China.utf8 
+[2] LC_CTYPE=Chinese (Simplified)_China.utf8   
+[3] LC_MONETARY=Chinese (Simplified)_China.utf8
+[4] LC_NUMERIC=C                               
+[5] LC_TIME=Chinese (Simplified)_China.utf8    
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.18.6.1 glmnet_5.2          Matrix_1.7-6       
+[4] survival_3.8-12    
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2   tools_4.6.2      Rcpp_1.1.2       codetools_0.2-20
+ [5] splines_4.6.2    grid_4.6.2       iterators_1.0.14 foreach_1.5.2   
+ [9] shape_1.4.6.1    lattice_0.23-1  

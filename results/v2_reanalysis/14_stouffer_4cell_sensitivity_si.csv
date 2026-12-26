@@ -1,0 +1,9 @@
+"axis","shiozawa_endpoint","triage_adjustment","triage_method","total_n","total_events","Z_shiozawa","Z_triage","Stouffer_Z","Stouffer_two_sided_p"
+"BMMNC_Tcell_Effector_TIS_2Cohort","LFS","RAEB1_only","Standard_GLM",230,43,-0.805,-2.176,-2.2599,0.02382
+"BMMNC_Tcell_Effector_TIS_2Cohort","LFS","RAEB1_only","Firth_Penalized",230,43,-0.805,-2.104,-2.2004,0.02778
+"BMMNC_Tcell_Effector_TIS_2Cohort","LFS","RAEB1_plus_10Mut","Standard_GLM",230,43,-0.805,-1.438,-1.6436,0.1003
+"BMMNC_Tcell_Effector_TIS_2Cohort","LFS","RAEB1_plus_10Mut","Firth_Penalized",230,43,-0.805,-1.36,-1.579,0.1143
+"BMMNC_Tcell_Effector_TIS_2Cohort","OS","RAEB1_only","Standard_GLM",231,43,0.267,-2.176,-1.6703,0.09485
+"BMMNC_Tcell_Effector_TIS_2Cohort","OS","RAEB1_only","Firth_Penalized",231,43,0.267,-2.104,-1.6108,0.1072
+"BMMNC_Tcell_Effector_TIS_2Cohort","OS","RAEB1_plus_10Mut","Standard_GLM",231,43,0.267,-1.438,-1.054,0.2919
+"BMMNC_Tcell_Effector_TIS_2Cohort","OS","RAEB1_plus_10Mut","Firth_Penalized",231,43,0.267,-1.36,-0.9894,0.3224

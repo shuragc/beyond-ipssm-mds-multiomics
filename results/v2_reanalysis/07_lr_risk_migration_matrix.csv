@@ -1,0 +1,7 @@
+"cohort","scenario","N_total","N_LowerRisk","N_HigherRisk","Very_Low","Low","Moderate_Low","Moderate_High","High","Very_High"
+"Shiozawa_PureNonOv","best",68,48,20,10,29,9,9,7,4
+"Shiozawa_PureNonOv","mean",68,46,22,7,28,11,9,9,4
+"Shiozawa_PureNonOv","worst",68,31,37,0,15,16,14,13,10
+"Gerstung_PureNonOv","best",79,52,27,9,29,14,13,8,6
+"Gerstung_PureNonOv","mean",79,46,33,4,30,12,14,13,6
+"Gerstung_PureNonOv","worst",79,0,79,0,0,0,7,25,47

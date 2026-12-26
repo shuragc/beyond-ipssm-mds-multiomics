@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or aggregate audit dataset, please cite it as below."
+title: "Auditing Public MDS Transcriptomic Resources Against Official 41-Variable IPSS-M: Missing-Predictor Distortion, Provenance Conflicts, and Out-of-Fold Validation Limitations"
+version: "v1.1.3"
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/shuragc/beyond-ipssm-mds-multiomics"
+authors:
+  - family-names: "Li"
+    given-names: "Yang"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+  - family-names: "Guo"
+    given-names: "Chao"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+  - family-names: "Gao"
+    given-names: "Ya-yue"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+    orcid: "https://orcid.org/0000-0002-1065-6391"
+  - family-names: "Li"
+    given-names: "Zhen-ling"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital, Beijing, China"
+    orcid: "https://orcid.org/0000-0002-6623-1683"

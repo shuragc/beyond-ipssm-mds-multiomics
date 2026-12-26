@@ -1,0 +1,7 @@
+"assumed_3y_event_rate","assumed_C_index","N_for_OE_SE_0.10","N_for_C_SE_0.025","N_required_max","expected_events","method_note"
+0.2,0.75,400,720,720,144,"Illustrative uncensored binary O/E + Hanley-McNeil AUC approximation (NOT Riley 2022 survival simulation)"
+0.2,0.8,400,625,625,125,"Illustrative uncensored binary O/E + Hanley-McNeil AUC approximation (NOT Riley 2022 survival simulation)"
+0.25,0.75,300,600,600,150,"Illustrative uncensored binary O/E + Hanley-McNeil AUC approximation (NOT Riley 2022 survival simulation)"
+0.25,0.8,300,515,515,129,"Illustrative uncensored binary O/E + Hanley-McNeil AUC approximation (NOT Riley 2022 survival simulation)"
+0.3,0.75,234,520,520,156,"Illustrative uncensored binary O/E + Hanley-McNeil AUC approximation (NOT Riley 2022 survival simulation)"
+0.3,0.8,234,445,445,134,"Illustrative uncensored binary O/E + Hanley-McNeil AUC approximation (NOT Riley 2022 survival simulation)"

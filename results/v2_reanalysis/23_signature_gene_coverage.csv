@@ -1,0 +1,8 @@
+"signature","total_genes","gerstung_gse19429_found","triage_gse220518_found","shiozawa_note"
+"SIG_LSC17_fixed",17,17,17,"Precomputed 65 MOFA biological signatures (gene-level raw matrix under EGA)"
+"SIG_EMK_Erythroid_Mega",20,19,20,"Domain score aggregated from Karimi-Lab MDS_MOFA BMMNC94 signature matrix"
+"SIG_IMP_Immature_Stem",22,21,22,"Domain score aggregated from Karimi-Lab MDS_MOFA BMMNC94 signature matrix"
+"SIG_IFN_AntigenPres",22,21,22,"Domain score aggregated from Karimi-Lab MDS_MOFA BMMNC94 signature matrix"
+"SIG_Tcell_Effector_TIS",16,16,16,"Domain score aggregated from Karimi-Lab MDS_MOFA BMMNC94 signature matrix"
+"SIG_Immune_Checkpoint_Exhaust",17,17,17,"Domain score aggregated from Karimi-Lab MDS_MOFA BMMNC94 signature matrix"
+"SIG_Proliferation_CellCycle",16,16,16,"Domain score aggregated from Karimi-Lab MDS_MOFA BMMNC94 signature matrix"

@@ -1,0 +1,42 @@
+Official_IPSSM_Field,Shiozawa_PureNonOv_Missing,Shiozawa_Coding_Note,Gerstung_PureNonOv_Missing,Gerstung_Coding_Note
+HB,3/68 (4.4%),Direct from MDS_MOFA / Ogawa,2/79 (2.5%),Direct from Gerstung MOESM123
+PLT,3/68 (4.4%),Direct from MDS_MOFA / Ogawa,2/79 (2.5%),Direct from Gerstung MOESM123
+BM_BLAST,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,8/79 (10.1%),Direct from Gerstung MOESM123
+del5q,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,5/79 (6.3%),Direct from Gerstung MOESM123
+del7_7q,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,2/79 (2.5%),Direct from Gerstung MOESM123
+complex,0/68 (0.0%),Derived proxy (n_cna>=3 -> all 0; tested vs NA),5/79 (6.3%),Direct from Gerstung MOESM123
+CYTO_IPSSR,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,5/79 (6.3%),ISCN karyotype parser (Schanz 2012)
+del17_17p,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,2/79 (2.5%),ISCN karyotype parser (Schanz 2012)
+TP53mut,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+TP53maxvaf,1/68 (1.5%),Direct from MDS_MOFA / Ogawa,4/79 (5.1%),Direct from Gerstung MOESM123
+TP53loh,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,3/79 (3.8%),Direct from Gerstung MOESM123
+MLL_PTD,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,79/79 (100.0%),Not profiled (100% NA -> constant shift)
+FLT3,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+ASXL1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+BCOR,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+BCORL1,68/68 (100.0%),Not profiled (NA),79/79 (100.0%),Not profiled (NA)
+CBL,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+CEBPA,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+DNMT3A,0/68 (0.0%),Includes *_Focal_del in baseline (tested vs strict seq),0/79 (0.0%),Direct from Gerstung MOESM123
+ETV6,0/68 (0.0%),Includes *_Focal_del in baseline (tested vs strict seq),0/79 (0.0%),Direct from Gerstung MOESM123
+EZH2,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+IDH1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+IDH2,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+KRAS,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+NF1,0/68 (0.0%),Includes *_Focal_del in baseline (tested vs strict seq),0/79 (0.0%),Direct from Gerstung MOESM123
+NPM1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+NRAS,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+RUNX1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+SETBP1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,79/79 (100.0%),Not profiled (NA)
+SF3B1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+SRSF2,0/68 (0.0%),Includes *_Focal_del in baseline (tested vs strict seq),0/79 (0.0%),Direct from Gerstung MOESM123
+STAG2,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+U2AF1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+ETNK1,68/68 (100.0%),Not profiled (NA),79/79 (100.0%),Not profiled (NA)
+GATA2,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+GNB1,68/68 (100.0%),Not profiled (NA),79/79 (100.0%),Not profiled (NA)
+PHF6,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+PPM1D,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,79/79 (100.0%),Not profiled (NA)
+PRPF8,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,79/79 (100.0%),Not profiled (NA)
+PTPN11,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123
+WT1,0/68 (0.0%),Direct from MDS_MOFA / Ogawa,0/79 (0.0%),Direct from Gerstung MOESM123

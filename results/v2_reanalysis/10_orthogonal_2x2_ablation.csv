@@ -1,0 +1,17 @@
+"cohort","endpoint","feature","cell","n","events","adj_HR","HR_lo","HR_hi","LRT_p","C_base","C_new","rand_drop_dedup_n_exceed","rand_drop_dedup_B_valid","rand_drop_emp_p_dedup_fixed_pure","rand_drop_scope_n_exceed","rand_drop_scope_B_valid","rand_drop_emp_p_scope_fixed_dedup"
+"Shiozawa","LFS_YEARS","DOM_Mature_Myeloid","All_WithOverlap",85,18,0.6859,0.4361,1.0788,0.10336,0.8287,0.8364,NA,NA,NA,NA,NA,NA
+"Shiozawa","LFS_YEARS","DOM_Mature_Myeloid","All_Deduplicated",78,16,0.6149,0.3775,1.0017,0.048331,0.8316,0.8468,NA,NA,NA,NA,NA,NA
+"Shiozawa","LFS_YEARS","DOM_Mature_Myeloid","PureMDS_WithOverlap",69,14,0.7442,0.4366,1.2684,0.27801,0.7559,0.7717,NA,NA,NA,NA,NA,NA
+"Shiozawa","LFS_YEARS","DOM_Mature_Myeloid","PureMDS_Deduplicated",64,13,0.7116,0.4085,1.2395,0.22878,0.7493,0.7612,506,1000,0.5065,273,1000,0.2737
+"Shiozawa","OS_YEARS","TE_LTR_log2","All_WithOverlap",90,22,1.6919,1.0472,2.7336,0.023823,0.8454,0.8793,NA,NA,NA,NA,NA,NA
+"Shiozawa","OS_YEARS","TE_LTR_log2","All_Deduplicated",83,20,1.7597,1.0531,2.9406,0.021874,0.8534,0.8824,NA,NA,NA,NA,NA,NA
+"Shiozawa","OS_YEARS","TE_LTR_log2","PureMDS_WithOverlap",70,14,1.7034,0.9948,2.9168,0.041117,0.75,0.8152,NA,NA,NA,NA,NA,NA
+"Shiozawa","OS_YEARS","TE_LTR_log2","PureMDS_Deduplicated",65,13,1.8047,1.0285,3.1667,0.028611,0.7469,0.821,308,1000,0.3087,894,1000,0.8941
+"Gerstung","LFS_YEARS","SIG_EMK_Erythroid_Mega","All_WithOverlap",85,32,0.8156,0.5665,1.1744,0.27758,0.7027,0.7215,NA,NA,NA,NA,NA,NA
+"Gerstung","LFS_YEARS","SIG_EMK_Erythroid_Mega","All_Deduplicated",81,31,0.7085,0.4991,1.0056,0.060447,0.716,0.7484,NA,NA,NA,NA,NA,NA
+"Gerstung","LFS_YEARS","SIG_EMK_Erythroid_Mega","PureMDS_WithOverlap",78,30,0.8306,0.5671,1.2165,0.34345,0.684,0.7023,NA,NA,NA,NA,NA,NA
+"Gerstung","LFS_YEARS","SIG_EMK_Erythroid_Mega","PureMDS_Deduplicated",74,29,0.707,0.4893,1.0216,0.071355,0.6993,0.7313,3,1000,0.004,979,1000,0.979
+"Gerstung","OS_YEARS","SIG_EMK_Erythroid_Mega","All_WithOverlap",86,28,0.8408,0.5675,1.2459,0.39121,0.7086,0.7071,NA,NA,NA,NA,NA,NA
+"Gerstung","OS_YEARS","SIG_EMK_Erythroid_Mega","All_Deduplicated",82,27,0.7302,0.5005,1.0653,0.11103,0.7257,0.724,NA,NA,NA,NA,NA,NA
+"Gerstung","OS_YEARS","SIG_EMK_Erythroid_Mega","PureMDS_WithOverlap",79,26,0.8648,0.5726,1.3062,0.4927,0.6743,0.6667,NA,NA,NA,NA,NA,NA
+"Gerstung","OS_YEARS","SIG_EMK_Erythroid_Mega","PureMDS_Deduplicated",75,25,0.739,0.4972,1.0986,0.14387,0.6923,0.6821,7,1000,0.008,834,1000,0.8342

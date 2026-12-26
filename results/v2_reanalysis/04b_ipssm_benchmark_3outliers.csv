@@ -1,0 +1,3 @@
+Mechanism_Category,N_Cases,Signed_Diff_Min,Signed_Diff_Max,Abs_Diff_Max,N_Tier_Changes,Tier_Change_Summary,Forensic_Summary
+TP53_Allelic_Coding_Discordance,1,1.7,1.7,1.7,1,High -> Very High (1 case),"Published df_mut.tsv codes TP53mono=1 despite del17p=1 and low-VAF TP53 mutation, whereas IPSSMprocess.R assigns TP53multi=1 (+1.180/ln 2 = +1.702 pts)."
+HB_4.0_g_dL_Clamp_Boundary,2,-0.22,-0.12,0.22,0,None (0 tier changes),"Cases sit at HB = 4.0 g/dL (exact lower clamp of IPSSMprocess.R pmax(4, HB)); pre-release clinical curation cannot be verified from public df_clinical.tsv."
